@@ -1,0 +1,3241 @@
+id,source,subject,topic,type,difficulty,question,reference_answer,option_a,option_b,option_c,option_d,correct_option
+0,Custom-Theory,Computer Science,,theory,easy,Which data structure uses LIFO (Last In First Out) order?,B,Queue,Stack,Linked List,Array,B
+1,Custom-Theory,Computer Science,,theory,medium,What is the worst-case time complexity of QuickSort?,B,O(n log n),O(n²),O(n),O(log n),B
+2,Custom-Theory,Computer Science,,theory,medium,Which algorithm finds the minimum spanning tree of a weighted undirected graph?,C,Dijkstra's,Bellman-Ford,Kruskal's,Floyd-Warshall,C
+3,Custom-Theory,Computer Science,,theory,easy,"In a direct-mapped cache, which field of the memory address determines the cache set?",B,Tag,Index,Offset,Block number,B
+4,Custom-Theory,Computer Science,,theory,medium,Which page replacement algorithm suffers from Belady's anomaly?,C,LRU,Optimal,FIFO,Clock,C
+5,Custom-Theory,Computer Science,,theory,easy,Which OSI layer is responsible for end-to-end error detection and flow control?,B,Network,Transport,Data Link,Session,B
+6,Custom-Theory,Computer Science,,theory,medium,Binary search on a sorted array of n elements has which time complexity?,C,O(n),O(n log n),O(log n),O(1),C
+7,Custom-Theory,Computer Science,,theory,medium,What is the height of a complete binary tree with n nodes?,B,O(n),O(log n),O(sqrt(n)),O(n log n),B
+8,Custom-Theory,Computer Science,,theory,easy,Which phase of a compiler converts source code into tokens?,B,Parsing,Lexical Analysis,Semantic Analysis,Code Generation,B
+9,Custom-Theory,Computer Science,,theory,medium,What is a semaphore used for in operating systems?,B,Memory allocation,Process synchronization,File management,CPU scheduling,B
+10,Custom-Theory,Computer Science,,theory,medium,Which protocol operates at the network layer and provides logical addressing?,C,TCP,UDP,IP,HTTP,C
+11,Custom-Theory,Computer Science,,theory,hard,What is the amortized time complexity of inserting an element into a dynamic array?,C,O(n),O(log n),O(1) amortized,O(n²),C
+12,Custom-Theory,Computer Science,,theory,medium,Which sorting algorithm is stable and has O(n log n) worst-case complexity?,C,QuickSort,HeapSort,Merge Sort,Shell Sort,C
+13,Custom-Theory,Computer Science,,theory,easy,What does CPU scheduling algorithm 'Round Robin' use to allocate CPU time?,B,Priority levels,Fixed time quantum,Burst time,Arrival time,B
+14,Custom-Theory,Computer Science,,theory,medium,Which normal form eliminates transitive dependencies?,C,1NF,2NF,3NF,BCNF,C
+15,Custom-Theory,Computer Science,,theory,medium,"In a min-heap, which element is always at the root?",C,Maximum element,Median element,Minimum element,Last inserted element,C
+16,Custom-Theory,Computer Science,,theory,hard,What is the time complexity of building a heap from an unsorted array of n elements?,B,O(n log n),O(n),O(n²),O(log n),B
+17,Custom-Theory,Computer Science,,theory,medium,Which memory allocation strategy selects the smallest free block that satisfies a request?,B,First Fit,Best Fit,Worst Fit,Next Fit,B
+18,Custom-Theory,Computer Science,,theory,easy,What does DNS stand for and what is its primary function?,B,Data Network System — routes packets,Domain Name System — translates names to IPs,Dynamic Node Service — assigns IPs,Distributed Network Schema — stores routing tables,B
+19,Custom-Theory,Computer Science,,theory,medium,Which parsing technique uses a stack and a parsing table to parse input bottom-up?,C,Recursive descent,LL(1),LR parsing,Earley parsing,C
+20,Custom-Theory,Computer Science,,theory,medium,What traversal of a BST gives nodes in sorted (ascending) order?,C,Pre-order,Post-order,In-order,Level-order,C
+21,Custom-Theory,Computer Science,,theory,hard,Dijkstra's algorithm fails when the graph contains edges with what property?,B,Undirected edges,Negative weight edges,Self-loops,Parallel edges,B
+22,Custom-Theory,Computer Science,,theory,medium,What is the purpose of the Translation Lookaside Buffer (TLB)?,B,Store program instructions,Cache virtual-to-physical address mappings,Store process control blocks,Buffer disk writes,B
+23,Custom-Theory,Computer Science,,theory,medium,"In SQL, which clause is used to filter groups after a GROUP BY?",C,WHERE,FILTER,HAVING,SELECT,C
+24,Custom-Theory,Computer Science,,theory,medium,What is the purpose of the three-way handshake in TCP?,B,Encrypt data,Establish connection and synchronize sequence numbers,Route packets,Detect congestion,B
+25,Custom-Theory,Computer Science,,theory,medium,What is the worst-case time complexity of searching in a hash table with chaining?,C,O(1),O(log n),O(n),O(n²),C
+26,Custom-Theory,Computer Science,,theory,medium,Which algorithmic technique is used in the Fibonacci sequence computation to avoid redundant calculations?,C,Greedy,Divide and Conquer,Memoization / Dynamic Programming,Backtracking,C
+27,Custom-Theory,Computer Science,,theory,hard,"In the context of deadlock, what does the 'no preemption' condition mean?",B,Processes cannot be paused,Resources cannot be forcibly taken from a process,No circular waiting allowed,Mutual exclusion is enforced,B
+28,Custom-Theory,Computer Science,,theory,medium,What is a foreign key in a relational database?,B,A key that is encrypted,An attribute referencing the primary key of another table,A key with no duplicates,A composite key,B
+29,Custom-Theory,Computer Science,,theory,medium,What does a syntax-directed definition (SDD) associate with grammar productions?,B,Token patterns,Semantic rules and attributes,Optimization passes,Machine code templates,B
+30,Custom-Theory,Computer Science,,theory,medium,Which data structure is most suitable for implementing a priority queue efficiently?,C,Array,Linked List,Binary Heap,Hash Table,C
+31,Custom-Theory,Computer Science,,theory,medium,What is the key idea behind Huffman coding?,B,Fixed-length encoding,Assign shorter codes to frequent symbols,Use run-length encoding,Arithmetic encoding,B
+32,Custom-Theory,Computer Science,,theory,easy,What is the role of the process control block (PCB)?,B,Store file descriptors,Store process state and CPU context,Manage virtual memory,Handle interrupts,B
+33,Custom-Theory,Computer Science,,theory,hard,What anomaly does BCNF (Boyce-Codd Normal Form) resolve that 3NF does not fully address?,C,Multi-valued dependencies,Partial dependencies,Functional dependencies where determinant is not a superkey,Join dependencies,C
+34,Custom-Theory,Computer Science,,theory,hard,What is the purpose of CSMA/CD in Ethernet networks?,B,Encrypt Ethernet frames,Detect and handle collisions on a shared medium,Assign MAC addresses,Route between subnets,B
+35,Custom-Theory,Computer Science,,theory,hard,What is the difference between a complete binary tree and a full binary tree?,B,They are the same,Full: 0 or 2 children per node; Complete: all levels full except last filled left-to-right,Full: sorted; Complete: balanced,Full: has n leaves; Complete: has n nodes,B
+36,Custom-Theory,Computer Science,,theory,medium,What is the recurrence relation for the time complexity of binary search?,B,T(n) = 2T(n/2) + O(n),T(n) = T(n/2) + O(1),T(n) = T(n-1) + O(1),T(n) = 2T(n/2) + O(1),B
+37,Custom-Theory,Computer Science,,theory,medium,What is demand paging in operating systems?,C,Loading all pages at startup,Allocating fixed memory to each process,Loading pages only when accessed via page faults,Swapping entire processes,C
+38,Custom-Theory,Computer Science,,theory,medium,What is the difference between a compiler and an interpreter?,B,Compilers are slower,Compilers translate all at once before execution; interpreters translate line by line during execution,Interpreters produce executables,No difference,B
+39,Custom-Theory,Computer Science,,theory,medium,What is the result of a natural join between two relations with a common attribute?,B,Cartesian product,"Combines rows with matching values on common attributes, removing duplicate columns",Only returns matching primary keys,Same as outer join,B
+40,Custom-Theory,Discrete Math,,theory,easy,What is the contrapositive of the statement 'If P then Q'?,C,If Q then P,If not P then not Q,If not Q then not P,If P then not Q,C
+41,Custom-Theory,Discrete Math,,theory,easy,What is the cardinality of the power set of a set with n elements?,D,n,2n,n²,2ⁿ,D
+42,Custom-Theory,Discrete Math,,theory,medium,A graph with n vertices and n-1 edges that is connected and acyclic is called a:,C,Complete graph,Bipartite graph,Tree,Eulerian graph,C
+43,Custom-Theory,Discrete Math,,theory,medium,How many ways can 5 people be arranged in a line?,C,25,60,120,720,C
+44,Custom-Theory,Discrete Math,,theory,medium,Which of the following is a tautology?,C,P ∧ ¬P,P → Q,P ∨ ¬P,P ↔ Q,C
+45,Custom-Theory,Discrete Math,,theory,medium,"What is gcd(48, 18) using the Euclidean algorithm?",C,2,3,6,9,C
+46,Custom-Theory,Discrete Math,,theory,medium,An Eulerian circuit exists in a graph if and only if:,C,All vertices have odd degree,The graph is a tree,The graph is connected and every vertex has even degree,The graph is bipartite,C
+47,Custom-Theory,Discrete Math,,theory,medium,How many ways can a committee of 3 be chosen from 8 people?,B,24,56,120,336,B
+48,Custom-Theory,Discrete Math,,theory,medium,A relation R on a set A is an equivalence relation if it is:,C,Reflexive and transitive only,Symmetric and antisymmetric,"Reflexive, symmetric, and transitive",Reflexive and antisymmetric,C
+49,Custom-Theory,Discrete Math,,theory,medium,What is the negation of 'There exists an x such that P(x)'?,C,There exists x such that ¬P(x),"For all x, P(x)","For all x, ¬P(x)",There exists x such that P(x),C
+50,Custom-Theory,Discrete Math,,theory,hard,What is the chromatic number of a complete graph Kₙ?,C,2,n-1,n,⌈n/2⌉,C
+51,Custom-Theory,Discrete Math,,theory,medium,Which of the following integers is prime?,D,81,87,91,97,D
+52,Custom-Theory,Discrete Math,,theory,medium,"The Pigeonhole Principle states that if n+1 objects are placed in n boxes, then:",C,All boxes are empty,At least one box is empty,At least one box contains at least 2 objects,All boxes have equal objects,C
+53,Custom-Theory,Discrete Math,,theory,hard,"What is the closed form of the recurrence T(n) = T(n-1) + n, T(1) = 1?",C,O(n),O(n log n),n(n+1)/2,2ⁿ,C
+54,Custom-Theory,Discrete Math,,theory,easy,"What is A ∩ B if A = {1,2,3,4} and B = {3,4,5,6}?",B,"{1,2,3,4,5,6}","{3,4}","{1,2,5,6}",{},B
+55,Custom-Theory,Discrete Math,,theory,medium,Which of the following logical equivalences represents De Morgan's law?,B,¬(P ∧ Q) ≡ ¬P ∧ ¬Q,¬(P ∧ Q) ≡ ¬P ∨ ¬Q,P ∧ Q ≡ Q ∧ P,P → Q ≡ Q → P,B
+56,Custom-Theory,Discrete Math,,theory,medium,How many edges does a complete graph Kₙ have?,C,n,n-1,n(n-1)/2,n²,C
+57,Custom-Theory,Discrete Math,,theory,medium,In how many ways can the letters of the word 'MISSISSIPPI' be arranged?,B,11!,"34,650","40,320",11!/4!,B
+58,Custom-Theory,Discrete Math,,theory,medium,Proof by contradiction assumes:,B,The statement is true,"The negation of the statement, then derives a contradiction",A special case of the statement,An axiom,B
+59,Custom-Theory,Discrete Math,,theory,easy,A function f: A → B is bijective if it is:,C,Only injective,Only surjective,Both injective and surjective,Neither injective nor surjective,C
+60,Custom-Theory,Discrete Math,,theory,medium,What is 15 mod 7?,B,0,1,2,3,B
+61,Custom-Theory,Discrete Math,,theory,hard,A Hamiltonian path visits every vertex of a graph exactly once. Does every graph with an Eulerian circuit have a Hamiltonian path?,B,"Yes, always","No, they are independent properties","Yes, if the graph is connected",Only if the graph is bipartite,B
+62,Custom-Theory,Discrete Math,,theory,medium,What is the truth value of the statement: 'If 2+2=5 then the moon is made of cheese'?,B,False,True,Undefined,Depends on Q,B
+63,Custom-Theory,Discrete Math,,theory,medium,What does the Master Theorem case 1 state (T(n) = aT(n/b) + f(n))?,B,T(n) = Θ(f(n)),T(n) = Θ(n^(log_b a)),T(n) = Θ(f(n) log n),T(n) = Θ(n²),B
+64,Custom-Theory,Discrete Math,,theory,medium,What is the difference between a relation and a function?,B,No difference,A function maps each domain element to exactly one codomain element,A relation must be bijective,A function can be one-to-many,B
+65,Custom-Theory,Discrete Math,,theory,hard,How many binary strings of length 8 have exactly three 1s?,B,24,56,70,256,B
+66,Custom-Theory,Discrete Math,,theory,medium,Simplify the Boolean expression: A·(A + B),C,A + B,A·B,A,B,C
+67,Custom-Theory,Discrete Math,,theory,medium,What is a bipartite graph?,B,A graph with no cycles,A graph whose vertices can be split into two sets with edges only between sets,A complete graph,A directed graph,B
+68,Custom-Theory,Discrete Math,,theory,medium,What does Fermat's Little Theorem state?,B,Every integer has a unique prime factorization,"aᵖ⁻¹ ≡ 1 (mod p) for prime p and gcd(a,p)=1",Every prime is odd,a² ≡ 1 (mod p),B
+69,Custom-Theory,Discrete Math,,theory,medium,"In mathematical induction, what are the two steps required?",B,Contradiction step and conclusion,Base case and inductive step,Hypothesis and theorem,Lemma and corollary,B
+70,Custom-Theory,Machine Learning,,theory,easy,What is the difference between classification and regression in supervised learning?,B,Classification uses more data,Classification predicts discrete labels; regression predicts continuous values,Regression is unsupervised,No difference,B
+71,Custom-Theory,Machine Learning,,theory,medium,What does the bias-variance tradeoff describe?,B,Speed vs accuracy,"Underfitting vs overfitting: high bias=underfitting, high variance=overfitting",Training size vs test size,Precision vs recall,B
+72,Custom-Theory,Machine Learning,,theory,medium,What is the role of an activation function in a neural network?,C,Initialize weights,Normalize inputs,Introduce non-linearity,Compute gradients,C
+73,Custom-Theory,Machine Learning,,theory,medium,What does the gradient descent algorithm minimize?,B,The learning rate,The loss/cost function,The number of features,The training data size,B
+74,Custom-Theory,Machine Learning,,theory,medium,What is the objective of the k-means clustering algorithm?,B,Maximize inter-cluster distance,Minimize within-cluster sum of squared distances,Classify labeled data,Find the decision boundary,B
+75,Custom-Theory,Machine Learning,,theory,medium,Which metric is most appropriate for evaluating a classifier on a highly imbalanced dataset?,C,Accuracy,Mean Squared Error,F1-score or AUC-ROC,R-squared,C
+76,Custom-Theory,Machine Learning,,theory,medium,What is regularization in machine learning and why is it used?,C,Speed up training,Increase model complexity,Prevent overfitting by penalizing large weights,Normalize input features,C
+77,Custom-Theory,Machine Learning,,theory,medium,What criterion does the ID3 algorithm use to split nodes in a decision tree?,B,Gini impurity,Information gain (entropy reduction),Variance reduction,Chi-squared test,B
+78,Custom-Theory,Machine Learning,,theory,hard,What problem does the vanishing gradient problem cause in deep neural networks?,B,Overfitting,Slow convergence; early layers receive near-zero gradients and do not learn,Exploding weights,High memory usage,B
+79,Custom-Theory,Machine Learning,,theory,easy,What is cross-validation used for in machine learning?,B,Increase training data,Estimate model performance and reduce overfitting risk,Select the best features,Normalize data,B
+80,Custom-Theory,Machine Learning,,theory,medium,What does the Naive Bayes classifier assume about features?,B,Features are correlated,Features are conditionally independent given the class,Features are normally distributed,All features have equal importance,B
+81,Custom-Theory,Machine Learning,,theory,medium,What is the main goal of Principal Component Analysis (PCA)?,C,Classify data,Cluster data,Reduce dimensionality by projecting onto axes of maximum variance,Normalize features,C
+82,Custom-Theory,Machine Learning,,theory,medium,What is the key difference between bagging and boosting?,B,Bagging uses more trees,Bagging trains in parallel reducing variance; boosting trains sequentially reducing bias,Boosting uses random subsets,No difference,B
+83,Custom-Theory,Machine Learning,,theory,hard,What is the kernel trick in Support Vector Machines?,B,Regularize the margin,Implicitly map data to higher dimensions using a kernel function to enable non-linear separation,Reduce feature dimensions,Select support vectors,B
+84,Custom-Theory,Machine Learning,,theory,medium,What is dropout in neural networks and why is it used?,B,A learning rate schedule,Randomly deactivating neurons during training to prevent overfitting,A weight initialization method,An activation function,B
+85,Custom-Theory,Machine Learning,,theory,medium,What is the difference between batch gradient descent and stochastic gradient descent (SGD)?,B,Batch GD is faster,Batch GD uses full dataset; SGD uses one sample per update,SGD always converges better,No practical difference,B
+86,Custom-Theory,Machine Learning,,theory,medium,What is the purpose of a validation set (separate from test set) in model training?,B,Additional training data,Tune hyperparameters and select models without touching the test set,Replace the test set,Normalize features,B
+87,Custom-Theory,Machine Learning,,theory,hard,"In the context of Bayesian inference, what is a prior distribution?",B,The likelihood of data,Our belief about a parameter before observing data,The model accuracy,The posterior after observing data,B
+88,Custom-Theory,Machine Learning,,theory,medium,What is backpropagation in neural networks?,B,A forward pass through the network,Computing gradients via chain rule from output to input layers,An activation function,A type of regularization,B
+89,Custom-Theory,Machine Learning,,theory,medium,A model predicts 90 positives out of 100 true positives (recall=0.9) and 80 of its 100 predictions are correct (precision=0.8). What is the F1-score?,C,0.80,0.85,0.847,0.90,C
+90,Custom-Theory,Machine Learning,,theory,medium,What is the elbow method used for in k-means clustering?,B,Initialize centroids,Select the optimal number of clusters k,Measure cluster purity,Compute silhouette scores,B
+91,Custom-Theory,Machine Learning,,theory,hard,What is the VC dimension and what does it measure?,C,Training error,Number of features,Capacity of a hypothesis class to shatter points,Number of support vectors,C
+92,Custom-Theory,Machine Learning,,theory,medium,Why is feature scaling (normalization/standardization) important in many ML algorithms?,B,Reduces training data,Ensures features contribute equally and improves convergence,Increases model complexity,Removes missing values,B
+93,Custom-Theory,Machine Learning,,theory,medium,What is pruning in decision trees?,B,Adding more nodes,Removing branches to reduce overfitting,Splitting the root node,Selecting features,B
+94,Custom-Theory,Machine Learning,,theory,easy,What is the difference between a shallow neural network and a deep neural network?,B,Shallow networks have more neurons,Deep networks have multiple hidden layers; shallow networks have one,Shallow networks use different activation functions,No difference,B
+95,Custom-Theory,Machine Learning,,theory,hard,What is the purpose of momentum in gradient descent optimization?,B,Reduce learning rate,Accumulate gradient velocity to accelerate convergence and escape local minima,Regularize weights,Normalize gradients,B
+96,Custom-Theory,Machine Learning,,theory,medium,What is the difference between L1 and L2 regularization?,B,L1 is faster,L1 promotes sparsity (zero weights); L2 shrinks all weights proportionally,L2 removes features,No difference,B
+97,Custom-Theory,Machine Learning,,theory,hard,What is the key idea behind a Generative Adversarial Network (GAN)?,B,Supervised classification,Generator and discriminator compete: generator fools discriminator,Clustering real data,Dimensionality reduction,B
+98,Custom-Theory,Machine Learning,,theory,medium,What does AUC-ROC measure?,B,Mean squared error,Model's discrimination ability across all classification thresholds,Training accuracy,Feature importance,B
+99,Custom-Theory,Machine Learning,,theory,medium,What is the curse of dimensionality?,C,Too many training examples,Too many output classes,Increasing dimensions makes data sparse and distances less meaningful,Too many hidden layers,C
+100,Custom-Theory,Computer Security,,theory,easy,What is the difference between symmetric and asymmetric encryption?,B,Symmetric is slower,Symmetric uses one key; asymmetric uses public-private key pair,Asymmetric is older,No difference,B
+101,Custom-Theory,Computer Security,,theory,medium,What is a man-in-the-middle (MITM) attack?,B,Flooding a server with traffic,Secretly intercepting/altering communication between two parties,Guessing passwords,Injecting SQL queries,B
+102,Custom-Theory,Computer Security,,theory,medium,What is a hash function property called 'collision resistance'?,B,Same input always gives same output,Infeasible to find two inputs with the same hash,Hash is reversible,Hash length is variable,B
+103,Custom-Theory,Computer Security,,theory,easy,What does the principle of least privilege state?,C,All users have admin rights,Users get maximum access,Users/processes have only minimum necessary access,Access is denied by default,C
+104,Custom-Theory,Computer Security,,theory,medium,What is a buffer overflow attack?,B,Overloading a network buffer,Writing beyond a buffer's boundary to corrupt adjacent memory/execute malicious code,Encrypting a buffer,Sending malformed packets,B
+105,Custom-Theory,Computer Security,,theory,medium,What is the purpose of a firewall?,C,Encrypt all traffic,Speed up connections,Monitor and filter network traffic based on security rules,Store network logs,C
+106,Custom-Theory,Computer Security,,theory,hard,What makes RSA encryption secure?,B,Long key length alone,Difficulty of factoring the product of two large primes,Secret algorithm,Use of symmetric keys,B
+107,Custom-Theory,Computer Security,,theory,medium,What is SQL injection?,B,A buffer overflow in SQL,Inserting malicious SQL via input fields to manipulate the database,Encrypting SQL queries,A denial-of-service attack on databases,B
+108,Custom-Theory,Computer Security,,theory,easy,What is two-factor authentication (2FA)?,B,Using two passwords,Verifying identity using two independent factors,Encrypting login data,Logging in from two devices,B
+109,Custom-Theory,Computer Security,,theory,medium,What is the difference between IDS and IPS?,B,IDS is hardware; IPS is software,IDS detects and alerts; IPS detects and actively blocks,IPS is older,No difference,B
+110,Custom-Theory,Computer Security,,theory,medium,What is a digital signature used for?,B,Encrypt messages,Verify sender authenticity and message integrity,Store passwords,Generate random keys,B
+111,Custom-Theory,Computer Security,,theory,medium,What is cross-site scripting (XSS)?,B,SQL injection variant,Injecting malicious scripts into web pages to run in victims' browsers,Encrypting web traffic,Brute-forcing passwords,B
+112,Custom-Theory,Computer Security,,theory,medium,What is the purpose of salting passwords before hashing?,B,Make hashing faster,Add random data to prevent rainbow table attacks,Encrypt the hash,Increase password length,B
+113,Custom-Theory,Computer Security,,theory,medium,What is a Denial of Service (DoS) attack?,B,Stealing login credentials,Flooding a server to make it unavailable to legitimate users,Intercepting communications,Injecting malicious code,B
+114,Custom-Theory,Computer Security,,theory,medium,What is role-based access control (RBAC)?,B,Access based on time of day,Permissions assigned to roles; users inherit permissions via role membership,All users have equal access,Access based on location,B
+115,Custom-Theory,Computer Security,,theory,hard,What is the difference between a block cipher and a stream cipher?,B,Block ciphers are weaker,Block ciphers encrypt fixed-size blocks; stream ciphers encrypt bit by bit,Stream ciphers use public keys,No difference,B
+116,Custom-Theory,Computer Security,,theory,medium,What does HTTPS provide over HTTP?,B,Faster connections,Encryption and authentication via TLS/SSL,Larger file transfers,Compression,B
+117,Custom-Theory,Computer Security,,theory,medium,What is a zero-day vulnerability?,B,A bug fixed immediately,A vulnerability unknown to the vendor with no available patch,A vulnerability discovered in version 0,An old unpatched bug,B
+118,Custom-Theory,Computer Security,,theory,medium,What is a certificate authority (CA) in the context of PKI?,B,A firewall vendor,A trusted entity issuing digital certificates to verify public key ownership,A password manager,A network router,B
+119,Custom-Theory,Computer Security,,theory,medium,What is the difference between authentication and authorization?,B,They are the same,Authentication verifies identity; authorization determines access rights,Authorization happens before authentication,Authentication checks passwords only,B
+120,Custom-Theory,Intro CS,,theory,easy,What is a variable in programming?,B,A fixed constant,A named memory location holding a changeable value,A function,A data type,B
+121,Custom-Theory,Intro CS,,theory,easy,What is the difference between a while loop and a for loop?,B,While loops are faster,For loops iterate a known number of times; while loops iterate while a condition holds,No difference,While loops cannot use counters,B
+122,Custom-Theory,Intro CS,,theory,easy,What is a function in programming?,B,A loop structure,A named reusable block of code that performs a specific task,A data type,A variable,B
+123,Custom-Theory,Intro CS,,theory,easy,What is the difference between an integer and a float in programming?,B,Integers are larger,Integers are whole numbers; floats have decimal points,Floats are faster,No difference,B
+124,Custom-Theory,Intro CS,,theory,easy,What is a class in object-oriented programming?,B,A list of functions,A blueprint defining attributes and methods of objects,A type of loop,A database table,B
+125,Custom-Theory,Intro CS,,theory,medium,What is a base case in recursion and why is it necessary?,B,The first recursive call,The condition that stops recursion to prevent infinite calls,The return value,The function parameter,B
+126,Custom-Theory,Intro CS,,theory,easy,What is an array?,B,A linked list,"A collection of same-type elements in contiguous memory, accessed by index",A function,A type of loop,B
+127,Custom-Theory,Intro CS,,theory,easy,What is the output of: True AND False OR True?,B,False,True,,Error,B
+128,Custom-Theory,Intro CS,,theory,medium,What does O(1) time complexity mean?,C,Linear time,The algorithm runs once,Constant time regardless of input size,Logarithmic time,C
+129,Custom-Theory,Intro CS,,theory,easy,What is bubble sort?,B,Splits array in half,Repeatedly swaps adjacent elements if out of order until sorted,Uses a pivot element,Inserts elements one by one,B
+130,Custom-Theory,Intro CS,,theory,easy,What is an IP address?,B,A web browser,A numerical label identifying a device on a network,A type of cable,A domain name,B
+131,Custom-Theory,Intro CS,,theory,easy,What is the decimal value of the binary number 1011?,C,9,10,11,13,C
+132,Custom-Theory,Intro CS,,theory,medium,What is inheritance in OOP?,B,Copying a class,A child class acquiring properties and methods from a parent class,Overloading methods,Encapsulating data,B
+133,Custom-Theory,Intro CS,,theory,easy,What is a syntax error?,C,Wrong output,Infinite loop,Violation of language grammar rules detected before execution,Runtime crash,C
+134,Custom-Theory,Intro CS,,theory,easy,What is a dictionary (hash map) in Python?,B,A sorted list,A collection of unique key-value pairs with O(1) average lookup,A type of array,A linked list,B
+135,Custom-Theory,Intro CS,,theory,medium,What is the difference between procedural and object-oriented programming?,B,Procedural is newer,Procedural uses functions; OOP uses objects with data and behavior,OOP does not use functions,No difference,B
+136,Custom-Theory,Intro CS,,theory,easy,What does opening a file in 'w' mode do in Python?,C,Reads the file,Appends to the file,Creates or truncates the file for writing,Opens in binary mode,C
+137,Custom-Theory,Intro CS,,theory,easy,What is an exception in programming?,B,A syntax error,A runtime error event that can be caught and handled,A logical error,A compile-time error,B
+138,Custom-Theory,Intro CS,,theory,easy,What is the difference between a list and a tuple in Python?,B,Lists are immutable,Lists are mutable; tuples are immutable,Tuples allow duplicates,No difference,B
+139,Custom-Theory,Intro CS,,theory,medium,What is the difference between linear search and binary search?,B,Linear search is faster,Linear search is O(n) on unsorted data; binary search is O(log n) on sorted data,Binary search works on unsorted data,No difference,B
+140,Custom-Theory,DSA,,theory,easy,What is the difference between a stack and a queue? Give one real-world example of each.,,,,,,
+141,Custom-Theory,DSA,,theory,medium,Write a Python function to check if a given string is a palindrome using a stack.,,,,,,
+142,Custom-Theory,DSA,,theory,medium,Explain AVL trees. What rotations are performed to maintain balance?,,,,,,
+143,Custom-Theory,DSA,,theory,hard,"What is the time complexity of Dijkstra's algorithm using a min-heap, and why?",,,,,,
+144,Custom-Theory,DSA,,theory,easy,What is hashing? What is a collision and how can it be resolved?,,,,,,
+145,Custom-Theory,DSA,,theory,medium,Compare BFS and DFS. When would you prefer one over the other?,,,,,,
+146,Custom-Theory,DSA,,theory,hard,Explain dynamic programming with the 0/1 Knapsack problem. Write the recurrence.,,,,,,
+147,Custom-Theory,DSA,,theory,medium,What is a B-tree and why is it preferred in database indexing?,,,,,,
+148,Custom-Theory,Algorithms,,theory,easy,What is the difference between divide and conquer and dynamic programming?,,,,,,
+149,Custom-Theory,Algorithms,,theory,medium,"Trace merge sort on [38,27,43,3,9,82,10].",,,,,,
+150,Custom-Theory,Algorithms,,theory,medium,Explain NP-completeness. Give two examples.,,,,,,
+151,Custom-Theory,Algorithms,,theory,hard,Apply Master Theorem to T(n)=2T(n/2)+n.,,,,,,
+152,Custom-Theory,Algorithms,,theory,easy,What is a greedy algorithm? Give an example.,,,,,,
+153,Custom-Theory,Algorithms,,theory,medium,Explain Bellman-Ford. When to use it over Dijkstra's?,,,,,,
+154,Custom-Theory,Algorithms,,theory,hard,How does Floyd-Warshall work? Give its time complexity.,,,,,,
+155,Custom-Theory,Algorithms,,theory,medium,What is amortized analysis? Explain with dynamic array resizing.,,,,,,
+156,Custom-Theory,OS,,theory,easy,What is the difference between a process and a thread?,,,,,,
+157,Custom-Theory,OS,,theory,medium,Explain the four Coffman conditions for deadlock.,,,,,,
+158,Custom-Theory,OS,,theory,medium,"Compute average waiting time for SJF (non-preemptive) with burst times [6,8,7,3] and arrivals [0,1,2,3].",,,,,,
+159,Custom-Theory,OS,,theory,easy,What is virtual memory? How does paging implement it?,,,,,,
+160,Custom-Theory,OS,,theory,hard,Explain the Banker's Algorithm for deadlock avoidance.,,,,,,
+161,Custom-Theory,OS,,theory,medium,What is thrashing and how can it be prevented?,,,,,,
+162,Custom-Theory,OS,,theory,medium,Compare monolithic kernels and microkernels.,,,,,,
+163,Custom-Theory,OS,,theory,medium,Explain internal vs external fragmentation.,,,,,,
+164,Custom-Theory,DBMS,,theory,easy,What are the ACID properties?,,,,,,
+165,Custom-Theory,DBMS,,theory,medium,"Normalize Student(SID,Name,CourseID,CourseName,InstructorID,InstructorName) to 3NF.",,,,,,
+166,Custom-Theory,DBMS,,theory,medium,Difference between clustered and non-clustered index?,,,,,,
+167,Custom-Theory,DBMS,,theory,hard,Write SQL to find the second highest salary from Employee table.,,,,,,
+168,Custom-Theory,DBMS,,theory,easy,"Difference between DELETE, TRUNCATE, and DROP?",,,,,,
+169,Custom-Theory,DBMS,,theory,medium,Describe READ COMMITTED and SERIALIZABLE isolation levels.,,,,,,
+170,Custom-Theory,DBMS,,theory,medium,"Explain INNER JOIN, LEFT JOIN, and FULL OUTER JOIN with SQL examples.",,,,,,
+171,Custom-Theory,DBMS,,theory,hard,What is a B+ tree index? How does it differ from a B-tree?,,,,,,
+172,Custom-Theory,Programming,,theory,easy,Difference between pass by value and pass by reference?,,,,,,
+173,Custom-Theory,Programming,,theory,medium,Write a Python function to flatten a nested list of arbitrary depth.,,,,,,
+174,Custom-Theory,Programming,,theory,medium,"Explain OOP principles: encapsulation, inheritance, polymorphism, abstraction.",,,,,,
+175,Custom-Theory,Programming,,theory,hard,What is a Python decorator? Write one that measures execution time.,,,,,,
+176,Custom-Theory,Programming,,theory,easy,Mutable vs immutable data types in Python — give two examples of each.,,,,,,
+177,Custom-Theory,Programming,,theory,medium,"Explain try, except, else, finally in Python.",,,,,,
+178,Custom-Theory,Programming,,theory,medium,Implement a linked list in Python with insert and delete.,,,,,,
+179,Custom-Theory,Programming,,theory,hard,What are Python generators? Memory advantage over regular functions?,,,,,,
+10000,Custom-Code,DSA,,coding,easy,"Given an array of integers `nums` and an integer `target`, return indices of the two numbers such that they add up to `target`.
+
+You may assume that each input would have exactly one solution, and you may not use the same element twice.
+
+You can return the answer in any order.
+
+
+Example 1:
+Input: nums = [2,7,11,15], target = 9
+Output: [0,1]
+Output: Because nums[0] + nums[1] == 9, we return [0, 1].
+
+Example 2:
+Input: nums = [3,2,4], target = 6
+Output: [1,2]
+
+Example 3:
+Input: nums = [3,3], target = 6
+Output: [0,1]
+
+Constraints:
+`2 <= nums.length <= 103`
+`-109 <= nums[i] <= 109`
+`-109 <= target <= 109`
+Only one valid answer exists.",Two Sum,,,,,
+10001,Custom-Code,DSA,,coding,medium,"You are given two non-empty linked lists representing two non-negative integers. The digits are stored in reverse order, and each of their nodes contains a single digit. Add the two numbers and return the sum as a linked list.
+
+You may assume the two numbers do not contain any leading zero, except the number 0 itself.
+
+
+Example 1:
+Input: l1 = [2,4,3], l2 = [5,6,4]
+Output: [7,0,8]
+Explanation: 342 + 465 = 807.
+
+
+Example 2:
+Input: l1 = [0], l2 = [0]
+Output: [0]
+
+Example 3:
+Input: l1 = [9,9,9,9,9,9,9], l2 = [9,9,9,9]
+Output: [8,9,9,9,0,0,0,1]
+
+Constraints:
+The number of nodes in each linked list is in the range `[1, 100]`.
+
+`0 <= Node.val <= 9`
+It is guaranteed that the list represents a number that does not have leading zeros.",Add Two Numbers,,,,,
+10002,Custom-Code,DSA,,coding,medium,"Given a string `s`, find the length of the longest substring without repeating characters.
+
+
+Example 1:
+Input: s = ""abcabcbb""
+Output: 3
+Explanation: The answer is ""abc"", with the length of 3.
+
+
+Example 2:
+Input: s = ""bbbbb""
+Output: 1
+Explanation: The answer is ""b"", with the length of 1.
+
+
+Example 3:
+Input: s = ""pwwkew""
+Output: 3
+Explanation: The answer is ""wke"", with the length of 3.
+
+Notice that the answer must be a substring, ""pwke"" is a subsequence and not a substring.
+
+
+Example 4:
+Input: s = """"
+Output: 0
+
+Constraints:
+`0 <= s.length <= 5 * 104`
+`s` consists of English letters, digits, symbols and spaces.",Longest Substring Without Repeating Characters,,,,,
+10003,Custom-Code,DSA,,coding,medium,"Given a string `s`, return the longest palindromic substring in `s`.
+
+
+Example 1:
+Input: s = ""babad""
+Output: ""bab""
+Note: ""aba"" is also a valid answer.
+
+
+Example 2:
+Input: s = ""cbbd""
+Output: ""bb""
+
+Example 3:
+Input: s = ""a""
+Output: ""a""
+
+Example 4:
+Input: s = ""ac""
+Output: ""a""
+
+Constraints:
+`1 <= s.length <= 1000`
+`s` consist of only digits and English letters (lower-case and/or upper-case),",Longest Palindromic Substring,,,,,
+10004,Custom-Code,DSA,,coding,medium,"The string `""PAYPALISHIRING""` is written in a zigzag pattern on a given number of rows like this: (you may want to display this pattern in a fixed font for better legibility)
+P   A   H   N
+A P L S I I G
+Y   I   R
+And then read line by line: `""PAHNAPLSIIGYIR""`
+Write the code that will take a string and make this conversion given a number of rows:
+string convert(string s, int numRows);
+
+Example 1:
+Input: s = ""PAYPALISHIRING"", numRows = 3
+Output: ""PAHNAPLSIIGYIR""
+
+Example 2:
+Input: s = ""PAYPALISHIRING"", numRows = 4
+Output: ""PINALSIGYAHRPI""
+Explanation:
+P     I    N
+A   L S  I G
+Y A   H R
+P     I
+
+Example 3:
+Input: s = ""A"", numRows = 1
+Output: ""A""
+
+Constraints:
+`1 <= s.length <= 1000`
+`s` consists of English letters (lower-case and upper-case), `','` and `'.'`.
+
+`1 <= numRows <= 1000`",ZigZag Conversion,,,,,
+10005,Custom-Code,DSA,,coding,easy,"Given a signed 32-bit integer `x`, return `x` with its digits reversed. If reversing `x` causes the value to go outside the signed 32-bit integer range `[-231, 231 - 1]`, then return `0`.
+
+Assume the environment does not allow you to store 64-bit integers (signed or unsigned).
+
+
+Example 1:
+Input: x = 123
+Output: 321
+
+Example 2:
+Input: x = -123
+Output: -321
+
+Example 3:
+Input: x = 120
+Output: 21
+
+Example 4:
+Input: x = 0
+Output: 0
+
+Constraints:
+`-231 <= x <= 231 - 1`",Reverse Integer,,,,,
+10006,Custom-Code,DSA,,coding,medium,"Implement the `myAtoi(string s)` function, which converts a string to a 32-bit signed integer (similar to C/C++'s `atoi` function).
+
+The algorithm for `myAtoi(string s)` is as follows:
+Read in and ignore any leading whitespace.
+
+Check if the next character (if not already at the end of the string) is `'-'` or `'+'`. Read this character in if it is either. This determines if the final result is negative or positive respectively. Assume the result is positive if neither is present.
+
+Read in next the characters until the next non-digit charcter or the end of the input is reached. The rest of the string is ignored.
+
+Convert these digits into an integer (i.e. `""123"" -> 123`, `""0032"" -> 32`). If no digits were read, then the integer is `0`. Change the sign as necessary (from step 2).
+
+If the integer is out of the 32-bit signed integer range `[-231, 231 - 1]`, then clamp the integer so that it remains in the range. Specifically, integers less than `-231` should be clamped to `-231`, and integers greater than `231 - 1` should be clamped to `231 - 1`.
+
+Return the integer as the final result.
+
+Note:
+Only the space character `' '` is considered a whitespace character.
+
+Do not ignore any characters other than the leading whitespace or the rest of the string after the digits.
+
+
+Example 1:
+Input: s = ""42""
+Output: 42
+Explanation: The underlined characters are what is read in, the caret is the current reader position.
+
+Step 1: ""42"" (no characters read because there is no leading whitespace)
+         ^
+Step 2: ""42"" (no characters read because there is neither a '-' nor '+')
+         ^
+Step 3: ""42"" (""42"" is read in)
+           ^
+The parsed integer is 42.
+
+Since 42 is in the range [-231, 231 - 1], the final result is 42.
+
+
+Example 2:
+Input: s = ""   -42""
+Output: -42
+Explanation:
+Step 1: ""   -42"" (leading whitespace is read and ignored)
+            ^
+Step 2: ""   -42"" ('-' is read, so the result should be negative)
+             ^
+Step 3: ""   -42"" (""42"" is read in)
+               ^
+The parsed integer is -42.
+
+Since -42 is in the range [-231, 231 - 1], the final result is -42.
+
+
+Example 3:
+Input: s = ""4193 with words""
+Output: 4193
+Explanation:
+Step 1: ""4193 with words"" (no characters read because there is no leading whitespace)
+         ^
+Step 2: ""4193 with words"" (no characters read because there is neither a '-' nor '+')
+         ^
+Step 3: ""4193 with words"" (""4193"" is read in; reading stops because the next character is a non-digit)
+             ^
+The parsed integer is 4193.
+
+Since 4193 is in the range [-231, 231 - 1], the final result is 4193.
+
+
+Example 4:
+Input: s = ""words and 987""
+Output: 0
+Explanation:
+Step 1: ""words and 987"" (no characters read because there is no leading whitespace)
+         ^
+Step 2: ""words and 987"" (no characters read because there is neither a '-' nor '+')
+         ^
+Step 3: ""words and 987"" (reading stops immediately because there is a non-digit 'w')
+         ^
+The parsed integer is 0 because no digits were read.
+
+Since 0 is in the range [-231, 231 - 1], the final result is 0.
+
+
+Example 5:
+Input: s = ""-91283472332""
+Output: -2147483648
+Explanation:
+Step 1: ""-91283472332"" (no characters read because there is no leading whitespace)
+         ^
+Step 2: ""-91283472332"" ('-' is read, so the result should be negative)
+          ^
+Step 3: ""-91283472332"" (""91283472332"" is read in)
+                     ^
+The parsed integer is -91283472332.
+
+Since -91283472332 is less than the lower bound of the range [-231, 231 - 1], the final result is clamped to -231 = -2147483648. 
+
+Constraints:
+`0 <= s.length <= 200`
+`s` consists of English letters (lower-case and upper-case), digits (`0-9`), `' '`, `'+'`, `'-'`, and `'.'`.",String to Integer (atoi),,,,,
+10007,Custom-Code,DSA,,coding,easy,"Given an integer `x`, return `true` if `x` is palindrome integer.
+
+An integer is a palindrome when it reads the same backward as forward. For example, `121` is palindrome while `123` is not.
+
+
+Example 1:
+Input: x = 121
+Output: true
+
+Example 2:
+Input: x = -121
+Output: false
+Explanation: From left to right, it reads -121. From right to left, it becomes 121-. Therefore it is not a palindrome.
+
+
+Example 3:
+Input: x = 10
+Output: false
+Explanation: Reads 01 from right to left. Therefore it is not a palindrome.
+
+
+Example 4:
+Input: x = -101
+Output: false
+
+Constraints:
+`-231 <= x <= 231 - 1`
+Follow up: Could you solve it without converting the integer to a string?",Palindrome Number,,,,,
+10008,Custom-Code,DSA,,coding,medium,"Given `n` non-negative integers `a1, a2, ..., an` , where each represents a point at coordinate `(i, ai)`. `n` vertical lines are drawn such that the two endpoints of the line `i` is at `(i, ai)` and `(i, 0)`. Find two lines, which, together with the x-axis forms a container, such that the container contains the most water.
+
+Notice that you may not slant the container.
+
+
+Example 1:
+Input: height = [1,8,6,2,5,4,8,3,7]
+Output: 49
+Explanation: The above vertical lines are represented by array [1,8,6,2,5,4,8,3,7]. In this case, the max area of water (blue section) the container can contain is 49.
+
+
+Example 2:
+Input: height = [1,1]
+Output: 1
+
+Example 3:
+Input: height = [4,3,2,1,4]
+Output: 16
+
+Example 4:
+Input: height = [1,2,1]
+Output: 2
+
+Constraints:
+`n == height.length`
+`2 <= n <= 105`
+`0 <= height[i] <= 104`",Container With Most Water,,,,,
+10009,Custom-Code,DSA,,coding,medium,"Roman numerals are represented by seven different symbols: `I`, `V`, `X`, `L`, `C`, `D` and `M`.
+
+Symbol       Value
+I             1
+V             5
+X             10
+L             50
+C             100
+D             500
+M             1000
+For example, `2` is written as `II` in Roman numeral, just two one's added together. `12` is written as `XII`, which is simply `X + II`. The number `27` is written as `XXVII`, which is `XX + V + II`.
+
+Roman numerals are usually written largest to smallest from left to right. However, the numeral for four is not `IIII`. Instead, the number four is written as `IV`. Because the one is before the five we subtract it making four. The same principle applies to the number nine, which is written as `IX`. There are six instances where subtraction is used:
+`I` can be placed before `V` (5) and `X` (10) to make 4 and 9. 
+`X` can be placed before `L` (50) and `C` (100) to make 40 and 90. 
+`C` can be placed before `D` (500) and `M` (1000) to make 400 and 900.
+
+Given an integer, convert it to a roman numeral.
+
+
+Example 1:
+Input: num = 3
+Output: ""III""
+
+Example 2:
+Input: num = 4
+Output: ""IV""
+
+Example 3:
+Input: num = 9
+Output: ""IX""
+
+Example 4:
+Input: num = 58
+Output: ""LVIII""
+Explanation: L = 50, V = 5, III = 3.
+
+
+Example 5:
+Input: num = 1994
+Output: ""MCMXCIV""
+Explanation: M = 1000, CM = 900, XC = 90 and IV = 4.
+
+
+Constraints:
+`1 <= num <= 3999`",Integer to Roman,,,,,
+10010,Custom-Code,DSA,,coding,easy,"Roman numerals are represented by seven different symbols: `I`, `V`, `X`, `L`, `C`, `D` and `M`.
+
+Symbol       Value
+I             1
+V             5
+X             10
+L             50
+C             100
+D             500
+M             1000
+For example, `2` is written as `II` in Roman numeral, just two one's added together. `12` is written as `XII`, which is simply `X + II`. The number `27` is written as `XXVII`, which is `XX + V + II`.
+
+Roman numerals are usually written largest to smallest from left to right. However, the numeral for four is not `IIII`. Instead, the number four is written as `IV`. Because the one is before the five we subtract it making four. The same principle applies to the number nine, which is written as `IX`. There are six instances where subtraction is used:
+`I` can be placed before `V` (5) and `X` (10) to make 4 and 9. 
+`X` can be placed before `L` (50) and `C` (100) to make 40 and 90. 
+`C` can be placed before `D` (500) and `M` (1000) to make 400 and 900.
+
+Given a roman numeral, convert it to an integer.
+
+
+Example 1:
+Input: s = ""III""
+Output: 3
+
+Example 2:
+Input: s = ""IV""
+Output: 4
+
+Example 3:
+Input: s = ""IX""
+Output: 9
+
+Example 4:
+Input: s = ""LVIII""
+Output: 58
+Explanation: L = 50, V= 5, III = 3.
+
+
+Example 5:
+Input: s = ""MCMXCIV""
+Output: 1994
+Explanation: M = 1000, CM = 900, XC = 90 and IV = 4.
+
+
+Constraints:
+`1 <= s.length <= 15`
+`s` contains only the characters `('I', 'V', 'X', 'L', 'C', 'D', 'M')`.
+
+It is guaranteed that `s` is a valid roman numeral in the range `[1, 3999]`.",Roman to Integer,,,,,
+10011,Custom-Code,DSA,,coding,easy,"Write a function to find the longest common prefix string amongst an array of strings.
+
+If there is no common prefix, return an empty string `""""`.
+
+
+Example 1:
+Input: strs = [""flower"",""flow"",""flight""]
+Output: ""fl""
+
+Example 2:
+Input: strs = [""dog"",""racecar"",""car""]
+Output: """"
+Explanation: There is no common prefix among the input strings.
+
+
+Constraints:
+`0 <= strs.length <= 200`
+`0 <= strs[i].length <= 200`
+`strs[i]` consists of only lower-case English letters.",Longest Common Prefix,,,,,
+10012,Custom-Code,DSA,,coding,medium,"Given an integer array nums, return all the triplets `[nums[i], nums[j], nums[k]]` such that `i != j`, `i != k`, and `j != k`, and `nums[i] + nums[j] + nums[k] == 0`.
+
+Notice that the solution set must not contain duplicate triplets.
+
+
+Example 1:
+Input: nums = [-1,0,1,2,-1,-4]
+Output: [[-1,-1,2],[-1,0,1]]
+
+Example 2:
+Input: nums = []
+Output: []
+
+Example 3:
+Input: nums = [0]
+Output: []
+
+Constraints:
+`0 <= nums.length <= 3000`
+`-105 <= nums[i] <= 105`",3Sum,,,,,
+10013,Custom-Code,DSA,,coding,medium,"Given an array `nums` of n integers and an integer `target`, find three integers in `nums` such that the sum is closest to `target`. Return the sum of the three integers. You may assume that each input would have exactly one solution.
+
+
+Example 1:
+Input: nums = [-1,2,1,-4], target = 1
+Output: 2
+Explanation: The sum that is closest to the target is 2. (-1 + 2 + 1 = 2).
+
+
+Constraints:
+`3 <= nums.length <= 10^3`
+`-10^3 <= nums[i] <= 10^3`
+`-10^4 <= target <= 10^4`",3Sum Closest,,,,,
+10014,Custom-Code,DSA,,coding,medium,"Given a string containing digits from `2-9` inclusive, return all possible letter combinations that the number could represent. Return the answer in any order.
+
+A mapping of digit to letters (just like on the telephone buttons) is given below. Note that 1 does not map to any letters.
+
+
+Example 1:
+Input: digits = ""23""
+Output: [""ad"",""ae"",""af"",""bd"",""be"",""bf"",""cd"",""ce"",""cf""]
+
+Example 2:
+Input: digits = """"
+Output: []
+
+Example 3:
+Input: digits = ""2""
+Output: [""a"",""b"",""c""]
+
+Constraints:
+`0 <= digits.length <= 4`
+`digits[i]` is a digit in the range `['2', '9']`.",Letter Combinations of a Phone Number,,,,,
+10015,Custom-Code,DSA,,coding,medium,"Given an array `nums` of n integers and an integer `target`, are there elements a, b, c, and d in `nums` such that a + b + c + d = `target`? Find all unique quadruplets in the array which gives the sum of `target`.
+
+Notice that the solution set must not contain duplicate quadruplets.
+
+
+Example 1:
+Input: nums = [1,0,-1,0,-2,2], target = 0
+Output: [[-2,-1,1,2],[-2,0,0,2],[-1,0,0,1]]
+
+Example 2:
+Input: nums = [], target = 0
+Output: []
+
+Constraints:
+`0 <= nums.length <= 200`
+`-109 <= nums[i] <= 109`
+`-109 <= target <= 109`",4Sum,,,,,
+10016,Custom-Code,DSA,,coding,medium,"Given the `head` of a linked list, remove the `nth` node from the end of the list and return its head.
+
+Follow up: Could you do this in one pass?
+
+Example 1:
+Input: head = [1,2,3,4,5], n = 2
+Output: [1,2,3,5]
+
+Example 2:
+Input: head = [1], n = 1
+Output: []
+
+Example 3:
+Input: head = [1,2], n = 1
+Output: [1]
+
+Constraints:
+The number of nodes in the list is `sz`.
+
+`1 <= sz <= 30`
+`0 <= Node.val <= 100`
+`1 <= n <= sz`",Remove Nth Node From End of List,,,,,
+10017,Custom-Code,DSA,,coding,easy,"Given a string `s` containing just the characters `'('`, `')'`, `'{'`, `'}'`, `'['` and `']'`, determine if the input string is valid.
+
+An input string is valid if:
+Open brackets must be closed by the same type of brackets.
+
+Open brackets must be closed in the correct order.
+
+
+Example 1:
+Input: s = ""()""
+Output: true
+
+Example 2:
+Input: s = ""()[]{}""
+Output: true
+
+Example 3:
+Input: s = ""(]""
+Output: false
+
+Example 4:
+Input: s = ""([)]""
+Output: false
+
+Example 5:
+Input: s = ""{[]}""
+Output: true
+
+Constraints:
+`1 <= s.length <= 104`
+`s` consists of parentheses only `'()[]{}'`.",Valid Parentheses,,,,,
+10018,Custom-Code,DSA,,coding,easy,"Merge two sorted linked lists and return it as a sorted list. The list should be made by splicing together the nodes of the first two lists.
+
+
+Example 1:
+Input: l1 = [1,2,4], l2 = [1,3,4]
+Output: [1,1,2,3,4,4]
+
+Example 2:
+Input: l1 = [], l2 = []
+Output: []
+
+Example 3:
+Input: l1 = [], l2 = [0]
+Output: [0]
+
+Constraints:
+The number of nodes in both lists is in the range `[0, 50]`.
+
+`-100 <= Node.val <= 100`
+Both `l1` and `l2` are sorted in non-decreasing order.",Merge Two Sorted Lists,,,,,
+10019,Custom-Code,DSA,,coding,medium,"Given `n` pairs of parentheses, write a function to generate all combinations of well-formed parentheses.
+
+
+Example 1:
+Input: n = 3
+Output: [""((()))"",""(()())"",""(())()"",""()(())"",""()()()""]
+
+Example 2:
+Input: n = 1
+Output: [""()""]
+
+Constraints:
+`1 <= n <= 8`",Generate Parentheses,,,,,
+10020,Custom-Code,DSA,,coding,medium,"Given a linked list, swap every two adjacent nodes and return its head.
+
+
+Example 1:
+Input: head = [1,2,3,4]
+Output: [2,1,4,3]
+
+Example 2:
+Input: head = []
+Output: []
+
+Example 3:
+Input: head = [1]
+Output: [1]
+
+Constraints:
+The number of nodes in the list is in the range `[0, 100]`.
+
+`0 <= Node.val <= 100`
+Follow up: Can you solve the problem without modifying the values in the list's nodes? (i.e., Only nodes themselves may be changed.)",Swap Nodes in Pairs,,,,,
+10021,Custom-Code,DSA,,coding,easy,"Given a sorted array nums, remove the duplicates in-place such that each element appears only once and returns the new length.
+
+Do not allocate extra space for another array, you must do this by modifying the input array in-place with O(1) extra memory.
+
+Clarification:
+Confused why the returned value is an integer but your answer is an array?
+Note that the input array is passed in by reference, which means a modification to the input array will be known to the caller as well.
+
+Internally you can think of this:
+// nums is passed in by reference. (i.e., without making a copy)
+int len = removeDuplicates(nums);
+// any modification to nums in your function would be known by the caller.
+
+// using the length returned by your function, it prints the first len elements.
+
+for (int i = 0; i < len; i++) {
+    print(nums[i]);
+}
+
+Example 1:
+Input: nums = [1,1,2]
+Output: 2, nums = [1,2]
+Explanation: Your function should return length = `2`, with the first two elements of `nums` being `1` and `2` respectively. It doesn't matter what you leave beyond the returned length.
+
+
+Example 2:
+Input: nums = [0,0,1,1,1,2,2,3,3,4]
+Output: 5, nums = [0,1,2,3,4]
+Explanation: Your function should return length = `5`, with the first five elements of `nums` being modified to `0`, `1`, `2`, `3`, and `4` respectively. It doesn't matter what values are set beyond the returned length.
+
+
+Constraints:
+`0 <= nums.length <= 3 * 104`
+`-104 <= nums[i] <= 104`
+`nums` is sorted in ascending order.",Remove Duplicates from Sorted Array,,,,,
+10022,Custom-Code,DSA,,coding,easy,"Given an array nums and a value `val`, remove all instances of that value in-place and return the new length.
+
+Do not allocate extra space for another array, you must do this by modifying the input array in-place with `O(1)` extra memory.
+
+The order of elements can be changed. It doesn't matter what you leave beyond the new length.
+
+Clarification:
+Confused why the returned value is an integer but your answer is an array?
+Note that the input array is passed in by reference, which means a modification to the input array will be known to the caller as well.
+
+Internally you can think of this:
+// nums is passed in by reference. (i.e., without making a copy)
+int len = removeElement(nums, val);
+// any modification to nums in your function would be known by the caller.
+
+// using the length returned by your function, it prints the first len elements.
+
+for (int i = 0; i < len; i++) {
+    print(nums[i]);
+}
+
+Example 1:
+Input: nums = [3,2,2,3], val = 3
+Output: 2, nums = [2,2]
+Explanation: Your function should return length = 2, with the first two elements of nums being 2.
+
+It doesn't matter what you leave beyond the returned length. For example if you return 2 with nums = [2,2,3,3] or nums = [2,2,0,0], your answer will be accepted.
+
+
+Example 2:
+Input: nums = [0,1,2,2,3,0,4,2], val = 2
+Output: 5, nums = [0,1,4,0,3]
+Explanation: Your function should return length = `5`, with the first five elements of `nums` containing `0`, `1`, `3`, `0`, and 4. Note that the order of those five elements can be arbitrary. It doesn't matter what values are set beyond the returned length.
+
+
+Constraints:
+`0 <= nums.length <= 100`
+`0 <= nums[i] <= 50`
+`0 <= val <= 100`",Remove Element,,,,,
+10023,Custom-Code,DSA,,coding,easy,"Implement strStr().
+
+Return the index of the first occurrence of needle in haystack, or `-1` if `needle` is not part of `haystack`.
+
+Clarification:
+What should we return when `needle` is an empty string? This is a great question to ask during an interview.
+
+For the purpose of this problem, we will return 0 when `needle` is an empty string. This is consistent to C's strstr() and Java's indexOf().
+
+
+Example 1:
+Input: haystack = ""hello"", needle = ""ll""
+Output: 2
+
+Example 2:
+Input: haystack = ""aaaaa"", needle = ""bba""
+Output: -1
+
+Example 3:
+Input: haystack = """", needle = """"
+Output: 0
+
+Constraints:
+`0 <= haystack.length, needle.length <= 5 * 104`
+`haystack` and `needle` consist of only lower-case English characters.",Implement strStr(),,,,,
+10024,Custom-Code,DSA,,coding,medium,"Given two integers `dividend` and `divisor`, divide two integers without using multiplication, division, and mod operator.
+
+Return the quotient after dividing `dividend` by `divisor`.
+
+The integer division should truncate toward zero, which means losing its fractional part. For example, `truncate(8.345) = 8` and `truncate(-2.7335) = -2`.
+
+Note: Assume we are dealing with an environment that could only store integers within the 32-bit signed integer range: `[−231, 231 − 1]`. For this problem, assume that your function returns `231 − 1` when the division result overflows.
+
+
+Example 1:
+Input: dividend = 10, divisor = 3
+Output: 3
+Explanation: 10/3 = truncate(3.33333..) = 3.
+
+
+Example 2:
+Input: dividend = 7, divisor = -3
+Output: -2
+Explanation: 7/-3 = truncate(-2.33333..) = -2.
+
+
+Example 3:
+Input: dividend = 0, divisor = 1
+Output: 0
+
+Example 4:
+Input: dividend = 1, divisor = 1
+Output: 1
+
+Constraints:
+`-231 <= dividend, divisor <= 231 - 1`
+`divisor != 0`",Divide Two Integers,,,,,
+10025,Custom-Code,DSA,,coding,medium,"Implement next permutation, which rearranges numbers into the lexicographically next greater permutation of numbers.
+
+If such an arrangement is not possible, it must rearrange it as the lowest possible order (i.e., sorted in ascending order).
+
+The replacement must be in place and use only constant extra memory.
+
+
+Example 1:
+Input: nums = [1,2,3]
+Output: [1,3,2]
+
+Example 2:
+Input: nums = [3,2,1]
+Output: [1,2,3]
+
+Example 3:
+Input: nums = [1,1,5]
+Output: [1,5,1]
+
+Example 4:
+Input: nums = [1]
+Output: [1]
+
+Constraints:
+`1 <= nums.length <= 100`
+`0 <= nums[i] <= 100`",Next Permutation,,,,,
+10026,Custom-Code,DSA,,coding,medium,"There is an integer array `nums` sorted in ascending order (with distinct values).
+
+Prior to being passed to your function, `nums` is rotated at an unknown pivot index `k` (`0 <= k < nums.length`) such that the resulting array is `[nums[k], nums[k+1], ..., nums[n-1], nums[0], nums[1], ..., nums[k-1]]` (0-indexed). For example, `[0,1,2,4,5,6,7]` might be rotated at pivot index `3` and become `[4,5,6,7,0,1,2]`.
+
+Given the array `nums` after the rotation and an integer `target`, return the index of `target` if it is in `nums`, or `-1` if it is not in `nums`.
+
+
+Example 1:
+Input: nums = [4,5,6,7,0,1,2], target = 0
+Output: 4
+
+Example 2:
+Input: nums = [4,5,6,7,0,1,2], target = 3
+Output: -1
+
+Example 3:
+Input: nums = [1], target = 0
+Output: -1
+
+Constraints:
+`1 <= nums.length <= 5000`
+`-104 <= nums[i] <= 104`
+All values of `nums` are unique.
+
+`nums` is guaranteed to be rotated at some pivot.
+
+`-104 <= target <= 104`
+Follow up: Can you achieve this in `O(log n)` time complexity?",Search in Rotated Sorted Array,,,,,
+10027,Custom-Code,DSA,,coding,medium,"Given an array of integers `nums` sorted in ascending order, find the starting and ending position of a given `target` value.
+
+If `target` is not found in the array, return `[-1, -1]`.
+
+Follow up: Could you write an algorithm with `O(log n)` runtime complexity?
+
+Example 1:
+Input: nums = [5,7,7,8,8,10], target = 8
+Output: [3,4]
+
+Example 2:
+Input: nums = [5,7,7,8,8,10], target = 6
+Output: [-1,-1]
+
+Example 3:
+Input: nums = [], target = 0
+Output: [-1,-1]
+
+Constraints:
+`0 <= nums.length <= 105`
+`-109 <= nums[i] <= 109`
+`nums` is a non-decreasing array.
+
+`-109 <= target <= 109`",Find First and Last Position of Element in Sorted Array,,,,,
+10028,Custom-Code,DSA,,coding,easy,"Given a sorted array of distinct integers and a target value, return the index if the target is found. If not, return the index where it would be if it were inserted in order.
+
+
+Example 1:
+Input: nums = [1,3,5,6], target = 5
+Output: 2
+
+Example 2:
+Input: nums = [1,3,5,6], target = 2
+Output: 1
+
+Example 3:
+Input: nums = [1,3,5,6], target = 7
+Output: 4
+
+Example 4:
+Input: nums = [1,3,5,6], target = 0
+Output: 0
+
+Example 5:
+Input: nums = [1], target = 0
+Output: 0
+
+Constraints:
+`1 <= nums.length <= 104`
+`-104 <= nums[i] <= 104`
+`nums` contains distinct values sorted in ascending order.
+
+`-104 <= target <= 104`",Search Insert Position,,,,,
+10029,Custom-Code,DSA,,coding,medium,"Determine if a `9 x 9` Sudoku board is valid. Only the filled cells need to be validated according to the following rules:
+Each row must contain the digits `1-9` without repetition.
+
+Each column must contain the digits `1-9` without repetition.
+
+Each of the nine `3 x 3` sub-boxes of the grid must contain the digits `1-9` without repetition.
+
+Note:
+A Sudoku board (partially filled) could be valid but is not necessarily solvable.
+
+Only the filled cells need to be validated according to the mentioned rules.
+
+
+Example 1:
+Input: board = 
+[[""5"",""3"",""."",""."",""7"",""."",""."",""."","".""]
+,[""6"",""."",""."",""1"",""9"",""5"",""."",""."","".""]
+,[""."",""9"",""8"",""."",""."",""."",""."",""6"","".""]
+,[""8"",""."",""."",""."",""6"",""."",""."",""."",""3""]
+,[""4"",""."",""."",""8"",""."",""3"",""."",""."",""1""]
+,[""7"",""."",""."",""."",""2"",""."",""."",""."",""6""]
+,[""."",""6"",""."",""."",""."",""."",""2"",""8"","".""]
+,[""."",""."",""."",""4"",""1"",""9"",""."",""."",""5""]
+,[""."",""."",""."",""."",""8"",""."",""."",""7"",""9""]]
+Output: true
+
+Example 2:
+Input: board = 
+[[""8"",""3"",""."",""."",""7"",""."",""."",""."","".""]
+,[""6"",""."",""."",""1"",""9"",""5"",""."",""."","".""]
+,[""."",""9"",""8"",""."",""."",""."",""."",""6"","".""]
+,[""8"",""."",""."",""."",""6"",""."",""."",""."",""3""]
+,[""4"",""."",""."",""8"",""."",""3"",""."",""."",""1""]
+,[""7"",""."",""."",""."",""2"",""."",""."",""."",""6""]
+,[""."",""6"",""."",""."",""."",""."",""2"",""8"","".""]
+,[""."",""."",""."",""4"",""1"",""9"",""."",""."",""5""]
+,[""."",""."",""."",""."",""8"",""."",""."",""7"",""9""]]
+Output: false
+
+Explanation: Same as Example 1, except with the 5 in the top left corner being modified to 8. Since there are two 8's in the top left 3x3 sub-box, it is invalid.
+
+
+Constraints:
+`board.length == 9`
+`board[i].length == 9`
+`board[i][j]` is a digit or `'.'`.",Valid Sudoku,,,,,
+10030,Custom-Code,DSA,,coding,medium,"The count-and-say sequence is a sequence of digit strings defined by the recursive formula:
+`countAndSay(1) = ""1""`
+`countAndSay(n)` is the way you would ""say"" the digit string from `countAndSay(n-1)`, which is then converted into a different digit string.
+
+To determine how you ""say"" a digit string, split it into the minimal number of groups so that each group is a contiguous section all of the same character. Then for each group, say the number of characters, then say the character. To convert the saying into a digit string, replace the counts with a number and concatenate every saying.
+
+For example, the saying and conversion for digit string `""3322251""`:
+Given a positive integer `n`, return the `nth` term of the count-and-say sequence.
+
+
+Example 1:
+Input: n = 1
+Output: ""1""
+Explanation: This is the base case.
+
+
+Example 2:
+Input: n = 4
+Output: ""1211""
+Explanation:
+countAndSay(1) = ""1""
+countAndSay(2) = say ""1"" = one 1 = ""11""
+countAndSay(3) = say ""11"" = two 1's = ""21""
+countAndSay(4) = say ""21"" = one 2 + one 1 = ""12"" + ""11"" = ""1211""
+
+Constraints:
+`1 <= n <= 30`",Count and Say,,,,,
+10031,Custom-Code,DSA,,coding,medium,"Given an array of distinct integers `candidates` and a target integer `target`, return a list of all unique combinations of `candidates` where the chosen numbers sum to `target`. You may return the combinations in any order.
+
+The same number may be chosen from `candidates` an unlimited number of times. Two combinations are unique if the frequency of at least one of the chosen numbers is different.
+
+It is guaranteed that the number of unique combinations that sum up to `target` is less than `150` combinations for the given input.
+
+
+Example 1:
+Input: candidates = [2,3,6,7], target = 7
+Output: [[2,2,3],[7]]
+Explanation:
+2 and 3 are candidates, and 2 + 2 + 3 = 7. Note that 2 can be used multiple times.
+
+7 is a candidate, and 7 = 7.
+
+These are the only two combinations.
+
+
+Example 2:
+Input: candidates = [2,3,5], target = 8
+Output: [[2,2,2,2],[2,3,3],[3,5]]
+
+Example 3:
+Input: candidates = [2], target = 1
+Output: []
+
+Example 4:
+Input: candidates = [1], target = 1
+Output: [[1]]
+
+Example 5:
+Input: candidates = [1], target = 2
+Output: [[1,1]]
+
+Constraints:
+`1 <= candidates.length <= 30`
+`1 <= candidates[i] <= 200`
+All elements of `candidates` are distinct.
+
+`1 <= target <= 500`",Combination Sum,,,,,
+10032,Custom-Code,DSA,,coding,medium,"Given a collection of candidate numbers (`candidates`) and a target number (`target`), find all unique combinations in `candidates` where the candidate numbers sum to `target`.
+
+Each number in `candidates` may only be used once in the combination.
+
+Note: The solution set must not contain duplicate combinations.
+
+
+Example 1:
+Input: candidates = [10,1,2,7,6,1,5], target = 8
+Output: 
+[
+[1,1,6],
+[1,2,5],
+[1,7],
+[2,6]
+]
+
+Example 2:
+Input: candidates = [2,5,2,1,2], target = 5
+Output: 
+[
+[1,2,2],
+[5]
+]
+
+Constraints:
+`1 <= candidates.length <= 100`
+`1 <= candidates[i] <= 50`
+`1 <= target <= 30`",Combination Sum II,,,,,
+10033,Custom-Code,DSA,,coding,medium,"Given two non-negative integers `num1` and `num2` represented as strings, return the product of `num1` and `num2`, also represented as a string.
+
+Note: You must not use any built-in BigInteger library or convert the inputs to integer directly.
+
+
+Example 1:
+Input: num1 = ""2"", num2 = ""3""
+Output: ""6""
+
+Example 2:
+Input: num1 = ""123"", num2 = ""456""
+Output: ""56088""
+
+Constraints:
+`1 <= num1.length, num2.length <= 200`
+`num1` and `num2` consist of digits only.
+
+Both `num1` and `num2` do not contain any leading zero, except the number `0` itself.",Multiply Strings,,,,,
+10034,Custom-Code,DSA,,coding,medium,"Given an array of non-negative integers `nums`, you are initially positioned at the first index of the array.
+
+Each element in the array represents your maximum jump length at that position.
+
+Your goal is to reach the last index in the minimum number of jumps.
+
+You can assume that you can always reach the last index.
+
+
+Example 1:
+Input: nums = [2,3,1,1,4]
+Output: 2
+Explanation: The minimum number of jumps to reach the last index is 2. Jump 1 step from index 0 to 1, then 3 steps to the last index.
+
+
+Example 2:
+Input: nums = [2,3,0,1,4]
+Output: 2
+
+Constraints:
+`1 <= nums.length <= 1000`
+`0 <= nums[i] <= 105`",Jump Game II,,,,,
+10035,Custom-Code,DSA,,coding,medium,"Given an array `nums` of distinct integers, return all the possible permutations. You can return the answer in any order.
+
+
+Example 1:
+Input: nums = [1,2,3]
+Output: [[1,2,3],[1,3,2],[2,1,3],[2,3,1],[3,1,2],[3,2,1]]
+
+Example 2:
+Input: nums = [0,1]
+Output: [[0,1],[1,0]]
+
+Example 3:
+Input: nums = [1]
+Output: [[1]]
+
+Constraints:
+`1 <= nums.length <= 6`
+`-10 <= nums[i] <= 10`
+All the integers of `nums` are unique.",Permutations,,,,,
+10036,Custom-Code,DSA,,coding,medium,"Given a collection of numbers, `nums`, that might contain duplicates, return all possible unique permutations in any order.
+
+
+Example 1:
+Input: nums = [1,1,2]
+Output:
+[[1,1,2],
+ [1,2,1],
+ [2,1,1]]
+
+Example 2:
+Input: nums = [1,2,3]
+Output: [[1,2,3],[1,3,2],[2,1,3],[2,3,1],[3,1,2],[3,2,1]]
+
+Constraints:
+`1 <= nums.length <= 8`
+`-10 <= nums[i] <= 10`",Permutations II,,,,,
+10037,Custom-Code,DSA,,coding,medium,"You are given an n x n 2D `matrix` representing an image, rotate the image by 90 degrees (clockwise).
+
+You have to rotate the image in-place, which means you have to modify the input 2D matrix directly. DO NOT allocate another 2D matrix and do the rotation.
+
+
+Example 1:
+Input: matrix = [[1,2,3],[4,5,6],[7,8,9]]
+Output: [[7,4,1],[8,5,2],[9,6,3]]
+
+Example 2:
+Input: matrix = [[5,1,9,11],[2,4,8,10],[13,3,6,7],[15,14,12,16]]
+Output: [[15,13,2,5],[14,3,4,1],[12,6,8,9],[16,7,10,11]]
+
+Example 3:
+Input: matrix = [[1]]
+Output: [[1]]
+
+Example 4:
+Input: matrix = [[1,2],[3,4]]
+Output: [[3,1],[4,2]]
+
+Constraints:
+`matrix.length == n`
+`matrix[i].length == n`
+`1 <= n <= 20`
+`-1000 <= matrix[i][j] <= 1000`",Rotate Image,,,,,
+10038,Custom-Code,DSA,,coding,medium,"Given an array of strings `strs`, group the anagrams together. You can return the answer in any order.
+
+An Anagram is a word or phrase formed by rearranging the letters of a different word or phrase, typically using all the original letters exactly once.
+
+
+Example 1:
+Input: strs = [""eat"",""tea"",""tan"",""ate"",""nat"",""bat""]
+Output: [[""bat""],[""nat"",""tan""],[""ate"",""eat"",""tea""]]
+
+Example 2:
+Input: strs = [""""]
+Output: [[""""]]
+
+Example 3:
+Input: strs = [""a""]
+Output: [[""a""]]
+
+Constraints:
+`1 <= strs.length <= 104`
+`0 <= strs[i].length <= 100`
+`strs[i]` consists of lower-case English letters.",Group Anagrams,,,,,
+10039,Custom-Code,DSA,,coding,medium,"Implement pow(x, n), which calculates `x` raised to the power `n` (i.e., `xn`).
+
+
+Example 1:
+Input: x = 2.00000, n = 10
+Output: 1024.00000
+
+Example 2:
+Input: x = 2.10000, n = 3
+Output: 9.26100
+
+Example 3:
+Input: x = 2.00000, n = -2
+Output: 0.25000
+Explanation: 2-2 = 1/22 = 1/4 = 0.25
+
+Constraints:
+`-100.0 < x < 100.0`
+`-231 <= n <= 231-1`
+`-104 <= xn <= 104`","Pow(x, n)",,,,,
+10040,Custom-Code,DSA,,coding,easy,"Given an integer array `nums`, find the contiguous subarray (containing at least one number) which has the largest sum and return its sum.
+
+
+Example 1:
+Input: nums = [-2,1,-3,4,-1,2,1,-5,4]
+Output: 6
+Explanation: [4,-1,2,1] has the largest sum = 6.
+
+
+Example 2:
+Input: nums = [1]
+Output: 1
+
+Example 3:
+Input: nums = [5,4,-1,7,8]
+Output: 23
+
+Constraints:
+`1 <= nums.length <= 3 * 104`
+`-105 <= nums[i] <= 105`
+Follow up: If you have figured out the `O(n)` solution, try coding another solution using the divide and conquer approach, which is more subtle.",Maximum Subarray,,,,,
+10041,Custom-Code,DSA,,coding,medium,"Given an `m x n` `matrix`, return all elements of the `matrix` in spiral order.
+
+
+Example 1:
+Input: matrix = [[1,2,3],[4,5,6],[7,8,9]]
+Output: [1,2,3,6,9,8,7,4,5]
+
+Example 2:
+Input: matrix = [[1,2,3,4],[5,6,7,8],[9,10,11,12]]
+Output: [1,2,3,4,8,12,11,10,9,5,6,7]
+
+Constraints:
+`m == matrix.length`
+`n == matrix[i].length`
+`1 <= m, n <= 10`
+`-100 <= matrix[i][j] <= 100`",Spiral Matrix,,,,,
+10042,Custom-Code,DSA,,coding,medium,"Given an array of non-negative integers `nums`, you are initially positioned at the first index of the array.
+
+Each element in the array represents your maximum jump length at that position.
+
+Determine if you are able to reach the last index.
+
+
+Example 1:
+Input: nums = [2,3,1,1,4]
+Output: true
+Explanation: Jump 1 step from index 0 to 1, then 3 steps to the last index.
+
+
+Example 2:
+Input: nums = [3,2,1,0,4]
+Output: false
+Explanation: You will always arrive at index 3 no matter what. Its maximum jump length is 0, which makes it impossible to reach the last index.
+
+
+Constraints:
+`1 <= nums.length <= 3 * 104`
+`0 <= nums[i] <= 105`",Jump Game,,,,,
+10043,Custom-Code,DSA,,coding,medium,"Given an array of `intervals` where `intervals[i] = [starti, endi]`, merge all overlapping intervals, and return an array of the non-overlapping intervals that cover all the intervals in the input.
+
+
+Example 1:
+Input: intervals = [[1,3],[2,6],[8,10],[15,18]]
+Output: [[1,6],[8,10],[15,18]]
+Explanation: Since intervals [1,3] and [2,6] overlaps, merge them into [1,6].
+
+
+Example 2:
+Input: intervals = [[1,4],[4,5]]
+Output: [[1,5]]
+Explanation: Intervals [1,4] and [4,5] are considered overlapping.
+
+
+Constraints:
+`1 <= intervals.length <= 104`
+`intervals[i].length == 2`
+`0 <= starti <= endi <= 104`",Merge Intervals,,,,,
+10044,Custom-Code,DSA,,coding,medium,"Given a set of non-overlapping intervals, insert a new interval into the intervals (merge if necessary).
+
+You may assume that the intervals were initially sorted according to their start times.
+
+
+Example 1:
+Input: intervals = [[1,3],[6,9]], newInterval = [2,5]
+Output: [[1,5],[6,9]]
+
+Example 2:
+Input: intervals = [[1,2],[3,5],[6,7],[8,10],[12,16]], newInterval = [4,8]
+Output: [[1,2],[3,10],[12,16]]
+Explanation: Because the new interval `[4,8]` overlaps with `[3,5],[6,7],[8,10]`.
+
+
+Example 3:
+Input: intervals = [], newInterval = [5,7]
+Output: [[5,7]]
+
+Example 4:
+Input: intervals = [[1,5]], newInterval = [2,3]
+Output: [[1,5]]
+
+Example 5:
+Input: intervals = [[1,5]], newInterval = [2,7]
+Output: [[1,7]]
+
+Constraints:
+`0 <= intervals.length <= 104`
+`intervals[i].length == 2`
+`0 <= intervals[i][0] <= intervals[i][1] <= 105`
+`intervals` is sorted by `intervals[i][0]` in ascending order.
+
+`newInterval.length == 2`
+`0 <= newInterval[0] <= newInterval[1] <= 105`",Insert Interval,,,,,
+10045,Custom-Code,DSA,,coding,easy,"Given a string `s` consists of some words separated by spaces, return the length of the last word in the string. If the last word does not exist, return `0`.
+
+A word is a maximal substring consisting of non-space characters only.
+
+
+Example 1:
+Input: s = ""Hello World""
+Output: 5
+
+Example 2:
+Input: s = "" ""
+Output: 0
+
+Constraints:
+`1 <= s.length <= 104`
+`s` consists of only English letters and spaces `' '`.",Length of Last Word,,,,,
+10046,Custom-Code,DSA,,coding,medium,"Given a positive integer `n`, generate an `n x n` `matrix` filled with elements from `1` to `n2` in spiral order.
+
+
+Example 1:
+Input: n = 3
+Output: [[1,2,3],[8,9,4],[7,6,5]]
+
+Example 2:
+Input: n = 1
+Output: [[1]]
+
+Constraints:
+`1 <= n <= 20`",Spiral Matrix II,,,,,
+10047,Custom-Code,DSA,,coding,medium,"Given the `head` of a linked list, rotate the list to the right by `k` places.
+
+
+Example 1:
+Input: head = [1,2,3,4,5], k = 2
+Output: [4,5,1,2,3]
+
+Example 2:
+Input: head = [0,1,2], k = 4
+Output: [2,0,1]
+
+Constraints:
+The number of nodes in the list is in the range `[0, 500]`.
+
+`-100 <= Node.val <= 100`
+`0 <= k <= 2 * 109`",Rotate List,,,,,
+10048,Custom-Code,DSA,,coding,medium,"A robot is located at the top-left corner of a `m x n` grid (marked 'Start' in the diagram below).
+
+The robot can only move either down or right at any point in time. The robot is trying to reach the bottom-right corner of the grid (marked 'Finish' in the diagram below).
+
+How many possible unique paths are there?
+
+Example 1:
+Input: m = 3, n = 7
+Output: 28
+
+Example 2:
+Input: m = 3, n = 2
+Output: 3
+Explanation:
+From the top-left corner, there are a total of 3 ways to reach the bottom-right corner:
+1. Right -> Down -> Down
+2. Down -> Down -> Right
+3. Down -> Right -> Down
+
+Example 3:
+Input: m = 7, n = 3
+Output: 28
+
+Example 4:
+Input: m = 3, n = 3
+Output: 6
+
+Constraints:
+`1 <= m, n <= 100`
+It's guaranteed that the answer will be less than or equal to `2 * 109`.",Unique Paths,,,,,
+10049,Custom-Code,DSA,,coding,medium,"A robot is located at the top-left corner of a `m x n` grid (marked 'Start' in the diagram below).
+
+The robot can only move either down or right at any point in time. The robot is trying to reach the bottom-right corner of the grid (marked 'Finish' in the diagram below).
+
+Now consider if some obstacles are added to the grids. How many unique paths would there be?
+An obstacle and space is marked as `1` and `0` respectively in the grid.
+
+
+Example 1:
+Input: obstacleGrid = [[0,0,0],[0,1,0],[0,0,0]]
+Output: 2
+Explanation: There is one obstacle in the middle of the 3x3 grid above.
+
+There are two ways to reach the bottom-right corner:
+1. Right -> Right -> Down -> Down
+2. Down -> Down -> Right -> Right
+
+Example 2:
+Input: obstacleGrid = [[0,1],[0,0]]
+Output: 1
+
+Constraints:
+`m == obstacleGrid.length`
+`n == obstacleGrid[i].length`
+`1 <= m, n <= 100`
+`obstacleGrid[i][j]` is `0` or `1`.",Unique Paths II,,,,,
+10050,Custom-Code,DSA,,coding,medium,"Given a `m x n` `grid` filled with non-negative numbers, find a path from top left to bottom right, which minimizes the sum of all numbers along its path.
+
+Note: You can only move either down or right at any point in time.
+
+
+Example 1:
+Input: grid = [[1,3,1],[1,5,1],[4,2,1]]
+Output: 7
+Explanation: Because the path 1 → 3 → 1 → 1 → 1 minimizes the sum.
+
+
+Example 2:
+Input: grid = [[1,2,3],[4,5,6]]
+Output: 12
+
+Constraints:
+`m == grid.length`
+`n == grid[i].length`
+`1 <= m, n <= 200`
+`0 <= grid[i][j] <= 100`",Minimum Path Sum,,,,,
+10051,Custom-Code,DSA,,coding,easy,"Given a non-empty array of decimal digits representing a non-negative integer, increment one to the integer.
+
+The digits are stored such that the most significant digit is at the head of the list, and each element in the array contains a single digit.
+
+You may assume the integer does not contain any leading zero, except the number 0 itself.
+
+
+Example 1:
+Input: digits = [1,2,3]
+Output: [1,2,4]
+Explanation: The array represents the integer 123.
+
+
+Example 2:
+Input: digits = [4,3,2,1]
+Output: [4,3,2,2]
+Explanation: The array represents the integer 4321.
+
+
+Example 3:
+Input: digits = [0]
+Output: [1]
+
+Constraints:
+`1 <= digits.length <= 100`
+`0 <= digits[i] <= 9`",Plus One,,,,,
+10052,Custom-Code,DSA,,coding,easy,"Given two binary strings `a` and `b`, return their sum as a binary string.
+
+
+Example 1:
+Input: a = ""11"", b = ""1""
+Output: ""100""
+
+Example 2:
+Input: a = ""1010"", b = ""1011""
+Output: ""10101""
+
+Constraints:
+`1 <= a.length, b.length <= 104`
+`a` and `b` consist only of `'0'` or `'1'` characters.
+
+Each string does not contain leading zeros except for the zero itself.",Add Binary,,,,,
+10053,Custom-Code,DSA,,coding,easy,"Given a non-negative integer `x`, compute and return the square root of `x`.
+
+Since the return type is an integer, the decimal digits are truncated, and only the integer part of the result is returned.
+
+
+Example 1:
+Input: x = 4
+Output: 2
+
+Example 2:
+Input: x = 8
+Output: 2
+Explanation: The square root of 8 is 2.82842..., and since the decimal part is truncated, 2 is returned.
+
+
+Constraints:
+`0 <= x <= 231 - 1`",Sqrt(x),,,,,
+10054,Custom-Code,DSA,,coding,easy,"You are climbing a staircase. It takes `n` steps to reach the top.
+
+Each time you can either climb `1` or `2` steps. In how many distinct ways can you climb to the top?
+
+Example 1:
+Input: n = 2
+Output: 2
+Explanation: There are two ways to climb to the top.
+
+1. 1 step + 1 step
+2. 2 steps
+
+Example 2:
+Input: n = 3
+Output: 3
+Explanation: There are three ways to climb to the top.
+
+1. 1 step + 1 step + 1 step
+2. 1 step + 2 steps
+3. 2 steps + 1 step
+
+Constraints:
+`1 <= n <= 45`",Climbing Stairs,,,,,
+10055,Custom-Code,DSA,,coding,medium,"Given a string `path`, which is an absolute path (starting with a slash `'/'`) to a file or directory in a Unix-style file system, convert it to the simplified canonical path.
+
+In a Unix-style file system, a period `'.'` refers to the current directory, a double period `'..'` refers to the directory up a level, and any multiple consecutive slashes (i.e. `'//'`) are treated as a single slash `'/'`. For this problem, any other format of periods such as `'...'` are treated as file/directory names.
+
+The canonical path should have the following format:
+The path starts with a single slash `'/'`.
+
+Any two directories are separated by a single slash `'/'`.
+
+The path does not end with a trailing `'/'`.
+
+The path only contains the directories on the path from the root directory to the target file or directory (i.e., no period `'.'` or double period `'..'`)
+Return the simplified canonical path.
+
+
+Example 1:
+Input: path = ""/home/""
+Output: ""/home""
+Explanation: Note that there is no trailing slash after the last directory name.
+
+
+Example 2:
+Input: path = ""/../""
+Output: ""/""
+Explanation: Going one level up from the root directory is a no-op, as the root level is the highest level you can go.
+
+
+Example 3:
+Input: path = ""/home//foo/""
+Output: ""/home/foo""
+Explanation: In the canonical path, multiple consecutive slashes are replaced by a single one.
+
+
+Example 4:
+Input: path = ""/a/./b/../../c/""
+Output: ""/c""
+
+Constraints:
+`1 <= path.length <= 3000`
+`path` consists of English letters, digits, period `'.'`, slash `'/'` or `'_'`.
+
+`path` is a valid absolute Unix path.",Simplify Path,,,,,
+10056,Custom-Code,DSA,,coding,medium,"Given an `m x n` matrix. If an element is 0, set its entire row and column to 0. Do it in-place.
+
+Follow up:
+A straight forward solution using O(mn) space is probably a bad idea.
+
+A simple improvement uses O(m + n) space, but still not the best solution.
+
+Could you devise a constant space solution?
+
+Example 1:
+Input: matrix = [[1,1,1],[1,0,1],[1,1,1]]
+Output: [[1,0,1],[0,0,0],[1,0,1]]
+
+Example 2:
+Input: matrix = [[0,1,2,0],[3,4,5,2],[1,3,1,5]]
+Output: [[0,0,0,0],[0,4,5,0],[0,3,1,0]]
+
+Constraints:
+`m == matrix.length`
+`n == matrix[0].length`
+`1 <= m, n <= 200`
+`-231 <= matrix[i][j] <= 231 - 1`",Set Matrix Zeroes,,,,,
+10057,Custom-Code,DSA,,coding,medium,"Write an efficient algorithm that searches for a value in an `m x n` matrix. This matrix has the following properties:
+Integers in each row are sorted from left to right.
+
+The first integer of each row is greater than the last integer of the previous row.
+
+
+Example 1:
+Input: matrix = [[1,3,5,7],[10,11,16,20],[23,30,34,60]], target = 3
+Output: true
+
+Example 2:
+Input: matrix = [[1,3,5,7],[10,11,16,20],[23,30,34,60]], target = 13
+Output: false
+
+Constraints:
+`m == matrix.length`
+`n == matrix[i].length`
+`1 <= m, n <= 100`
+`-104 <= matrix[i][j], target <= 104`",Search a 2D Matrix,,,,,
+10058,Custom-Code,DSA,,coding,medium,"Given an array `nums` with `n` objects colored red, white, or blue, sort them in-place so that objects of the same color are adjacent, with the colors in the order red, white, and blue.
+
+We will use the integers `0`, `1`, and `2` to represent the color red, white, and blue, respectively.
+
+
+Example 1:
+Input: nums = [2,0,2,1,1,0]
+Output: [0,0,1,1,2,2]
+
+Example 2:
+Input: nums = [2,0,1]
+Output: [0,1,2]
+
+Example 3:
+Input: nums = [0]
+Output: [0]
+
+Example 4:
+Input: nums = [1]
+Output: [1]
+
+Constraints:
+`n == nums.length`
+`1 <= n <= 300`
+`nums[i]` is `0`, `1`, or `2`.
+
+Follow up:
+Could you solve this problem without using the library's sort function?
+Could you come up with a one-pass algorithm using only `O(1)` constant space?",Sort Colors,,,,,
+10059,Custom-Code,DSA,,coding,medium,"Given two integers `n` and `k`, return all possible combinations of `k` numbers out of the range `[1, n]`.
+
+You may return the answer in any order.
+
+
+Example 1:
+Input: n = 4, k = 2
+Output:
+[
+  [2,4],
+  [3,4],
+  [2,3],
+  [1,2],
+  [1,3],
+  [1,4],
+]
+
+Example 2:
+Input: n = 1, k = 1
+Output: [[1]]
+
+Constraints:
+`1 <= n <= 20`
+`1 <= k <= n`",Combinations,,,,,
+10060,Custom-Code,DSA,,coding,medium,"Given an integer array `nums` of unique elements, return all possible subsets (the power set).
+
+The solution set must not contain duplicate subsets. Return the solution in any order.
+
+
+Example 1:
+Input: nums = [1,2,3]
+Output: [[],[1],[2],[1,2],[3],[1,3],[2,3],[1,2,3]]
+
+Example 2:
+Input: nums = [0]
+Output: [[],[0]]
+
+Constraints:
+`1 <= nums.length <= 10`
+`-10 <= nums[i] <= 10`
+All the numbers of `nums` are unique.",Subsets,,,,,
+10061,Custom-Code,DSA,,coding,medium,"Given an `m x n` grid of characters `board` and a string `word`, return `true` if `word` exists in the grid.
+
+The word can be constructed from letters of sequentially adjacent cells, where adjacent cells are horizontally or vertically neighboring. The same letter cell may not be used more than once.
+
+
+Example 1:
+Input: board = [[""A"",""B"",""C"",""E""],[""S"",""F"",""C"",""S""],[""A"",""D"",""E"",""E""]], word = ""ABCCED""
+Output: true
+
+Example 2:
+Input: board = [[""A"",""B"",""C"",""E""],[""S"",""F"",""C"",""S""],[""A"",""D"",""E"",""E""]], word = ""SEE""
+Output: true
+
+Example 3:
+Input: board = [[""A"",""B"",""C"",""E""],[""S"",""F"",""C"",""S""],[""A"",""D"",""E"",""E""]], word = ""ABCB""
+Output: false
+
+Constraints:
+`m == board.length`
+`n = board[i].length`
+`1 <= m, n <= 6`
+`1 <= word.length <= 15`
+`board` and `word` consists of only lowercase and uppercase English letters.
+
+Follow up: Could you use search pruning to make your solution faster with a larger `board`?",Word Search,,,,,
+10062,Custom-Code,DSA,,coding,medium,"Given a sorted array nums, remove the duplicates in-place such that duplicates appeared at most twice and return the new length.
+
+Do not allocate extra space for another array; you must do this by modifying the input array in-place with O(1) extra memory.
+
+Clarification:
+Confused why the returned value is an integer, but your answer is an array?
+Note that the input array is passed in by reference, which means a modification to the input array will be known to the caller.
+
+Internally you can think of this:
+// nums is passed in by reference. (i.e., without making a copy)
+int len = removeDuplicates(nums);
+// any modification to nums in your function would be known by the caller.
+
+// using the length returned by your function, it prints the first len elements.
+
+for (int i = 0; i < len; i++) {
+    print(nums[i]);
+}
+
+Example 1:
+Input: nums = [1,1,1,2,2,3]
+Output: 5, nums = [1,1,2,2,3]
+Explanation: Your function should return length = `5`, with the first five elements of `nums` being `1, 1, 2, 2` and 3 respectively. It doesn't matter what you leave beyond the returned length.
+
+
+Example 2:
+Input: nums = [0,0,1,1,1,1,2,3,3]
+Output: 7, nums = [0,0,1,1,2,3,3]
+Explanation: Your function should return length = `7`, with the first seven elements of `nums` being modified to `0`, 0, 1, 1, 2, 3 and 3 respectively. It doesn't matter what values are set beyond the returned length.
+
+
+Constraints:
+`1 <= nums.length <= 3 * 104`
+`-104 <= nums[i] <= 104`
+`nums` is sorted in ascending order.",Remove Duplicates from Sorted Array II,,,,,
+10063,Custom-Code,DSA,,coding,medium,"There is an integer array `nums` sorted in non-decreasing order (not necessarily with distinct values).
+
+Before being passed to your function, `nums` is rotated at an unknown pivot index `k` (`0 <= k < nums.length`) such that the resulting array is `[nums[k], nums[k+1], ..., nums[n-1], nums[0], nums[1], ..., nums[k-1]]` (0-indexed). For example, `[0,1,2,4,4,4,5,6,6,7]` might be rotated at pivot index `5` and become `[4,5,6,6,7,0,1,2,4,4]`.
+
+Given the array `nums` after the rotation and an integer `target`, return `true` if `target` is in `nums`, or `false` if it is not in `nums`.
+
+
+Example 1:
+Input: nums = [2,5,6,0,0,1,2], target = 0
+Output: true
+
+Example 2:
+Input: nums = [2,5,6,0,0,1,2], target = 3
+Output: false
+
+Constraints:
+`1 <= nums.length <= 5000`
+`-104 <= nums[i] <= 104`
+`nums` is guaranteed to be rotated at some pivot.
+
+`-104 <= target <= 104`
+Follow up: This problem is the same as Search in Rotated Sorted Array, where `nums` may contain duplicates. Would this affect the runtime complexity? How and why?",Search in Rotated Sorted Array II,,,,,
+10064,Custom-Code,DSA,,coding,medium,"Given the `head` of a sorted linked list, delete all nodes that have duplicate numbers, leaving only distinct numbers from the original list. Return the linked list sorted as well.
+
+
+Example 1:
+Input: head = [1,2,3,3,4,4,5]
+Output: [1,2,5]
+
+Example 2:
+Input: head = [1,1,1,2,3]
+Output: [2,3]
+
+Constraints:
+The number of nodes in the list is in the range `[0, 300]`.
+
+`-100 <= Node.val <= 100`
+The list is guaranteed to be sorted in ascending order.",Remove Duplicates from Sorted List II,,,,,
+10065,Custom-Code,DSA,,coding,easy,"Given the `head` of a sorted linked list, delete all duplicates such that each element appears only once. Return the linked list sorted as well.
+
+
+Example 1:
+Input: head = [1,1,2]
+Output: [1,2]
+
+Example 2:
+Input: head = [1,1,2,3,3]
+Output: [1,2,3]
+
+Constraints:
+The number of nodes in the list is in the range `[0, 300]`.
+
+`-100 <= Node.val <= 100`
+The list is guaranteed to be sorted in ascending order.",Remove Duplicates from Sorted List,,,,,
+10066,Custom-Code,DSA,,coding,medium,"Given the `head` of a linked list and a value `x`, partition it such that all nodes less than `x` come before nodes greater than or equal to `x`.
+
+You should preserve the original relative order of the nodes in each of the two partitions.
+
+
+Example 1:
+Input: head = [1,4,3,2,5,2], x = 3
+Output: [1,2,2,4,3,5]
+
+Example 2:
+Input: head = [2,1], x = 2
+Output: [1,2]
+
+Constraints:
+The number of nodes in the list is in the range `[0, 200]`.
+
+`-100 <= Node.val <= 100`
+`-200 <= x <= 200`",Partition List,,,,,
+10067,Custom-Code,DSA,,coding,easy,"Given two sorted integer arrays `nums1` and `nums2`, merge `nums2` into `nums1` as one sorted array.
+
+The number of elements initialized in `nums1` and `nums2` are `m` and `n` respectively. You may assume that `nums1` has a size equal to `m + n` such that it has enough space to hold additional elements from `nums2`.
+
+
+Example 1:
+Input: nums1 = [1,2,3,0,0,0], m = 3, nums2 = [2,5,6], n = 3
+Output: [1,2,2,3,5,6]
+
+Example 2:
+Input: nums1 = [1], m = 1, nums2 = [], n = 0
+Output: [1]
+
+Constraints:
+`nums1.length == m + n`
+`nums2.length == n`
+`0 <= m, n <= 200`
+`1 <= m + n <= 200`
+`-109 <= nums1[i], nums2[i] <= 109`",Merge Sorted Array,,,,,
+10068,Custom-Code,DSA,,coding,medium,"The gray code is a binary numeral system where two successive values differ in only one bit.
+
+Given an integer `n` representing the total number of bits in the code, return any sequence of gray code.
+
+A gray code sequence must begin with `0`.
+
+
+Example 1:
+Input: n = 2
+Output: [0,1,3,2]
+Explanation:
+00 - 0
+01 - 1
+11 - 3
+10 - 2
+[0,2,3,1] is also a valid gray code sequence.
+
+00 - 0
+10 - 2
+11 - 3
+01 - 1
+
+Example 2:
+Input: n = 1
+Output: [0,1]
+
+Constraints:
+`1 <= n <= 16`",Gray Code,,,,,
+10069,Custom-Code,DSA,,coding,medium,"Given an integer array `nums` that may contain duplicates, return all possible subsets (the power set).
+
+The solution set must not contain duplicate subsets. Return the solution in any order.
+
+
+Example 1:
+Input: nums = [1,2,2]
+Output: [[],[1],[1,2],[1,2,2],[2],[2,2]]
+
+Example 2:
+Input: nums = [0]
+Output: [[],[0]]
+
+Constraints:
+`1 <= nums.length <= 10`
+`-10 <= nums[i] <= 10`",Subsets II,,,,,
+10070,Custom-Code,DSA,,coding,medium,"A message containing letters from `A-Z` can be encoded into numbers using the following mapping:
+'A' -> ""1""
+'B' -> ""2""
+...
+
+'Z' -> ""26""
+To decode an encoded message, all the digits must be grouped then mapped back into letters using the reverse of the mapping above (there may be multiple ways). For example, `""11106""` can be mapped into:
+`""AAJF""` with the grouping `(1 1 10 6)`
+`""KJF""` with the grouping `(11 10 6)`
+Note that the grouping `(1 11 06)` is invalid because `""06""` cannot be mapped into `'F'` since `""6""` is different from `""06""`.
+
+Given a string `s` containing only digits, return the number of ways to decode it.
+
+The answer is guaranteed to fit in a 32-bit integer.
+
+
+Example 1:
+Input: s = ""12""
+Output: 2
+Explanation: ""12"" could be decoded as ""AB"" (1 2) or ""L"" (12).
+
+
+Example 2:
+Input: s = ""226""
+Output: 3
+Explanation: ""226"" could be decoded as ""BZ"" (2 26), ""VF"" (22 6), or ""BBF"" (2 2 6).
+
+
+Example 3:
+Input: s = ""0""
+Output: 0
+Explanation: There is no character that is mapped to a number starting with 0.
+
+The only valid mappings with 0 are 'J' -> ""10"" and 'T' -> ""20"", neither of which start with 0.
+
+Hence, there are no valid ways to decode this since all digits need to be mapped.
+
+
+Example 4:
+Input: s = ""06""
+Output: 0
+Explanation: ""06"" cannot be mapped to ""F"" because of the leading zero (""6"" is different from ""06"").
+
+
+Constraints:
+`1 <= s.length <= 100`
+`s` contains only digits and may contain leading zero(s).",Decode Ways,,,,,
+10071,Custom-Code,DSA,,coding,medium,"Given the `head` of a singly linked list and two integers `left` and `right` where `left <= right`, reverse the nodes of the list from position `left` to position `right`, and return the reversed list.
+
+
+Example 1:
+Input: head = [1,2,3,4,5], left = 2, right = 4
+Output: [1,4,3,2,5]
+
+Example 2:
+Input: head = [5], left = 1, right = 1
+Output: [5]
+
+Constraints:
+The number of nodes in the list is `n`.
+
+`1 <= n <= 500`
+`-500 <= Node.val <= 500`
+`1 <= left <= right <= n`
+Follow up: Could you do it in one pass?",Reverse Linked List II,,,,,
+10072,Custom-Code,DSA,,coding,medium,"Given a string `s` containing only digits, return all possible valid IP addresses that can be obtained from `s`. You can return them in any order.
+
+A valid IP address consists of exactly four integers, each integer is between `0` and `255`, separated by single dots and cannot have leading zeros. For example, ""0.1.2.201"" and ""192.168.1.1"" are valid IP addresses and ""0.011.255.245"", ""192.168.1.312"" and ""192.168@1.1"" are invalid IP addresses. 
+
+Example 1:
+Input: s = ""25525511135""
+Output: [""255.255.11.135"",""255.255.111.35""]
+
+Example 2:
+Input: s = ""0000""
+Output: [""0.0.0.0""]
+
+Example 3:
+Input: s = ""1111""
+Output: [""1.1.1.1""]
+
+Example 4:
+Input: s = ""010010""
+Output: [""0.10.0.10"",""0.100.1.0""]
+
+Example 5:
+Input: s = ""101023""
+Output: [""1.0.10.23"",""1.0.102.3"",""10.1.0.23"",""10.10.2.3"",""101.0.2.3""]
+
+Constraints:
+`0 <= s.length <= 3000`
+`s` consists of digits only.",Restore IP Addresses,,,,,
+10073,Custom-Code,DSA,,coding,medium,"Given the `root` of a binary tree, return the inorder traversal of its nodes' values.
+
+
+Example 1:
+Input: root = [1,null,2,3]
+Output: [1,3,2]
+
+Example 2:
+Input: root = []
+Output: []
+
+Example 3:
+Input: root = [1]
+Output: [1]
+
+Example 4:
+Input: root = [1,2]
+Output: [2,1]
+
+Example 5:
+Input: root = [1,null,2]
+Output: [1,2]
+
+Constraints:
+The number of nodes in the tree is in the range `[0, 100]`.
+
+`-100 <= Node.val <= 100`
+Follow up:
+Recursive solution is trivial, could you do it iteratively?",Binary Tree Inorder Traversal,,,,,
+10074,Custom-Code,DSA,,coding,medium,"Given an integer `n`, return all the structurally unique BST's (binary search trees), which has exactly `n` nodes of unique values from `1` to `n`. Return the answer in any order.
+
+
+Example 1:
+Input: n = 3
+Output: [[1,null,2,null,3],[1,null,3,2],[2,1,3],[3,1,null,null,2],[3,2,null,1]]
+
+Example 2:
+Input: n = 1
+Output: [[1]]
+
+Constraints:
+`1 <= n <= 8`",Unique Binary Search Trees II,,,,,
+10075,Custom-Code,DSA,,coding,medium,"Given an integer `n`, return the number of structurally unique BST's (binary search trees) which has exactly `n` nodes of unique values from `1` to `n`.
+
+
+Example 1:
+Input: n = 3
+Output: 5
+
+Example 2:
+Input: n = 1
+Output: 1
+
+Constraints:
+`1 <= n <= 19`",Unique Binary Search Trees,,,,,
+10076,Custom-Code,DSA,,coding,medium,"Given strings `s1`, `s2`, and `s3`, find whether `s3` is formed by an interleaving of `s1` and `s2`.
+
+An interleaving of two strings `s` and `t` is a configuration where they are divided into non-empty substrings such that:
+`s = s1 + s2 + ... + sn`
+`t = t1 + t2 + ... + tm`
+`|n - m| <= 1`
+The interleaving is `s1 + t1 + s2 + t2 + s3 + t3 + ...` or `t1 + s1 + t2 + s2 + t3 + s3 + ...`
+Note: `a + b` is the concatenation of strings `a` and `b`.
+
+
+Example 1:
+Input: s1 = ""aabcc"", s2 = ""dbbca"", s3 = ""aadbbcbcac""
+Output: true
+
+Example 2:
+Input: s1 = ""aabcc"", s2 = ""dbbca"", s3 = ""aadbbbaccc""
+Output: false
+
+Example 3:
+Input: s1 = """", s2 = """", s3 = """"
+Output: true
+
+Constraints:
+`0 <= s1.length, s2.length <= 100`
+`0 <= s3.length <= 200`
+`s1`, `s2`, and `s3` consist of lowercase English letters.
+
+Follow up: Could you solve it using only `O(s2.length)` additional memory space?",Interleaving String,,,,,
+10077,Custom-Code,DSA,,coding,medium,"Given the `root` of a binary tree, determine if it is a valid binary search tree (BST).
+
+A valid BST is defined as follows:
+The left subtree of a node contains only nodes with keys less than the node's key.
+
+The right subtree of a node contains only nodes with keys greater than the node's key.
+
+Both the left and right subtrees must also be binary search trees.
+
+
+Example 1:
+Input: root = [2,1,3]
+Output: true
+
+Example 2:
+Input: root = [5,1,4,null,null,3,6]
+Output: false
+Explanation: The root node's value is 5 but its right child's value is 4.
+
+
+Constraints:
+The number of nodes in the tree is in the range `[1, 104]`.
+
+`-231 <= Node.val <= 231 - 1`",Validate Binary Search Tree,,,,,
+10078,Custom-Code,DSA,,coding,easy,"Given the roots of two binary trees `p` and `q`, write a function to check if they are the same or not.
+
+Two binary trees are considered the same if they are structurally identical, and the nodes have the same value.
+
+
+Example 1:
+Input: p = [1,2,3], q = [1,2,3]
+Output: true
+
+Example 2:
+Input: p = [1,2], q = [1,null,2]
+Output: false
+
+Example 3:
+Input: p = [1,2,1], q = [1,1,2]
+Output: false
+
+Constraints:
+The number of nodes in both trees is in the range `[0, 100]`.
+
+`-104 <= Node.val <= 104`",Same Tree,,,,,
+10079,Custom-Code,DSA,,coding,easy,"Given the `root` of a binary tree, check whether it is a mirror of itself (i.e., symmetric around its center).
+
+
+Example 1:
+Input: root = [1,2,2,3,4,4,3]
+Output: true
+
+Example 2:
+Input: root = [1,2,2,null,3,null,3]
+Output: false
+
+Constraints:
+The number of nodes in the tree is in the range `[1, 1000]`.
+
+`-100 <= Node.val <= 100`
+Follow up: Could you solve it both recursively and iteratively?",Symmetric Tree,,,,,
+10080,Custom-Code,DSA,,coding,medium,"Given the `root` of a binary tree, return the level order traversal of its nodes' values. (i.e., from left to right, level by level).
+
+
+Example 1:
+Input: root = [3,9,20,null,null,15,7]
+Output: [[3],[9,20],[15,7]]
+
+Example 2:
+Input: root = [1]
+Output: [[1]]
+
+Example 3:
+Input: root = []
+Output: []
+
+Constraints:
+The number of nodes in the tree is in the range `[0, 2000]`.
+
+`-1000 <= Node.val <= 1000`",Binary Tree Level Order Traversal,,,,,
+10081,Custom-Code,DSA,,coding,medium,"Given the `root` of a binary tree, return the zigzag level order traversal of its nodes' values. (i.e., from left to right, then right to left for the next level and alternate between).
+
+
+Example 1:
+Input: root = [3,9,20,null,null,15,7]
+Output: [[3],[20,9],[15,7]]
+
+Example 2:
+Input: root = [1]
+Output: [[1]]
+
+Example 3:
+Input: root = []
+Output: []
+
+Constraints:
+The number of nodes in the tree is in the range `[0, 2000]`.
+
+`-100 <= Node.val <= 100`",Binary Tree Zigzag Level Order Traversal,,,,,
+10082,Custom-Code,DSA,,coding,easy,"Given the `root` of a binary tree, return its maximum depth.
+
+A binary tree's maximum depth is the number of nodes along the longest path from the root node down to the farthest leaf node.
+
+
+Example 1:
+Input: root = [3,9,20,null,null,15,7]
+Output: 3
+
+Example 2:
+Input: root = [1,null,2]
+Output: 2
+
+Example 3:
+Input: root = []
+Output: 0
+
+Example 4:
+Input: root = [0]
+Output: 1
+
+Constraints:
+The number of nodes in the tree is in the range `[0, 104]`.
+
+`-100 <= Node.val <= 100`",Maximum Depth of Binary Tree,,,,,
+10083,Custom-Code,DSA,,coding,medium,"Given two integer arrays `preorder` and `inorder` where `preorder` is the preorder traversal of a binary tree and `inorder` is the inorder traversal of the same tree, construct and return the binary tree.
+
+
+Example 1:
+Input: preorder = [3,9,20,15,7], inorder = [9,3,15,20,7]
+Output: [3,9,20,null,null,15,7]
+
+Example 2:
+Input: preorder = [-1], inorder = [-1]
+Output: [-1]
+
+Constraints:
+`1 <= preorder.length <= 3000`
+`inorder.length == preorder.length`
+`-3000 <= preorder[i], inorder[i] <= 3000`
+`preorder` and `inorder` consist of unique values.
+
+Each value of `inorder` also appears in `preorder`.
+
+`preorder` is guaranteed to be the preorder traversal of the tree.
+
+`inorder` is guaranteed to be the inorder traversal of the tree.",Construct Binary Tree from Preorder and Inorder Traversal,,,,,
+10084,Custom-Code,DSA,,coding,medium,"Given two integer arrays `inorder` and `postorder` where `inorder` is the inorder traversal of a binary tree and `postorder` is the postorder traversal of the same tree, construct and return the binary tree.
+
+
+Example 1:
+Input: inorder = [9,3,15,20,7], postorder = [9,15,7,20,3]
+Output: [3,9,20,null,null,15,7]
+
+Example 2:
+Input: inorder = [-1], postorder = [-1]
+Output: [-1]
+
+Constraints:
+`1 <= inorder.length <= 3000`
+`postorder.length == inorder.length`
+`-3000 <= inorder[i], postorder[i] <= 3000`
+`inorder` and `postorder` consist of unique values.
+
+Each value of `postorder` also appears in `inorder`.
+
+`inorder` is guaranteed to be the inorder traversal of the tree.
+
+`postorder` is guaranteed to be the postorder traversal of the tree.",Construct Binary Tree from Inorder and Postorder Traversal,,,,,
+10085,Custom-Code,DSA,,coding,medium,"Given the `root` of a binary tree, return the bottom-up level order traversal of its nodes' values. (i.e., from left to right, level by level from leaf to root).
+
+
+Example 1:
+Input: root = [3,9,20,null,null,15,7]
+Output: [[15,7],[9,20],[3]]
+
+Example 2:
+Input: root = [1]
+Output: [[1]]
+
+Example 3:
+Input: root = []
+Output: []
+
+Constraints:
+The number of nodes in the tree is in the range `[0, 2000]`.
+
+`-1000 <= Node.val <= 1000`",Binary Tree Level Order Traversal II,,,,,
+10086,Custom-Code,DSA,,coding,easy,"Given an integer array `nums` where the elements are sorted in ascending order, convert it to a height-balanced binary search tree.
+
+A height-balanced binary tree is a binary tree in which the depth of the two subtrees of every node never differs by more than one.
+
+
+Example 1:
+Input: nums = [-10,-3,0,5,9]
+Output: [0,-3,9,-10,null,5]
+Explanation: [0,-10,5,null,-3,null,9] is also accepted:
+
+Example 2:
+Input: nums = [1,3]
+Output: [3,1]
+Explanation: [1,3] and [3,1] are both a height-balanced BSTs.
+
+
+Constraints:
+`1 <= nums.length <= 104`
+`-104 <= nums[i] <= 104`
+`nums` is sorted in a strictly increasing order.",Convert Sorted Array to Binary Search Tree,,,,,
+10087,Custom-Code,DSA,,coding,medium,"Given the `head` of a singly linked list where elements are sorted in ascending order, convert it to a height balanced BST.
+
+For this problem, a height-balanced binary tree is defined as a binary tree in which the depth of the two subtrees of every node never differ by more than 1.
+
+
+Example 1:
+Input: head = [-10,-3,0,5,9]
+Output: [0,-3,9,-10,null,5]
+Explanation: One possible answer is [0,-3,9,-10,null,5], which represents the shown height balanced BST.
+
+
+Example 2:
+Input: head = []
+Output: []
+
+Example 3:
+Input: head = [0]
+Output: [0]
+
+Example 4:
+Input: head = [1,3]
+Output: [3,1]
+
+Constraints:
+The number of nodes in `head` is in the range `[0, 2 * 104]`.
+
+`-10^5 <= Node.val <= 10^5`",Convert Sorted List to Binary Search Tree,,,,,
+10088,Custom-Code,DSA,,coding,easy,"Given a binary tree, determine if it is height-balanced.
+
+For this problem, a height-balanced binary tree is defined as:
+a binary tree in which the left and right subtrees of every node differ in height by no more than 1.
+
+
+Example 1:
+Input: root = [3,9,20,null,null,15,7]
+Output: true
+
+Example 2:
+Input: root = [1,2,2,3,3,null,null,4,4]
+Output: false
+
+Example 3:
+Input: root = []
+Output: true
+
+Constraints:
+The number of nodes in the tree is in the range `[0, 5000]`.
+
+`-104 <= Node.val <= 104`",Balanced Binary Tree,,,,,
+10089,Custom-Code,DSA,,coding,easy,"Given a binary tree, find its minimum depth.
+
+The minimum depth is the number of nodes along the shortest path from the root node down to the nearest leaf node.
+
+Note: A leaf is a node with no children.
+
+
+Example 1:
+Input: root = [3,9,20,null,null,15,7]
+Output: 2
+
+Example 2:
+Input: root = [2,null,3,null,4,null,5,null,6]
+Output: 5
+
+Constraints:
+The number of nodes in the tree is in the range `[0, 105]`.
+
+`-1000 <= Node.val <= 1000`",Minimum Depth of Binary Tree,,,,,
+10090,Custom-Code,DSA,,coding,easy,"Given the `root` of a binary tree and an integer `targetSum`, return `true` if the tree has a root-to-leaf path such that adding up all the values along the path equals `targetSum`.
+
+A leaf is a node with no children.
+
+
+Example 1:
+Input: root = [5,4,8,11,null,13,4,7,2,null,null,null,1], targetSum = 22
+Output: true
+
+Example 2:
+Input: root = [1,2,3], targetSum = 5
+Output: false
+
+Example 3:
+Input: root = [1,2], targetSum = 0
+Output: false
+
+Constraints:
+The number of nodes in the tree is in the range `[0, 5000]`.
+
+`-1000 <= Node.val <= 1000`
+`-1000 <= targetSum <= 1000`",Path Sum,,,,,
+10091,Custom-Code,DSA,,coding,medium,"Given the `root` of a binary tree and an integer `targetSum`, return all root-to-leaf paths where each path's sum equals `targetSum`.
+
+A leaf is a node with no children.
+
+
+Example 1:
+Input: root = [5,4,8,11,null,13,4,7,2,null,null,5,1], targetSum = 22
+Output: [[5,4,11,2],[5,8,4,5]]
+
+Example 2:
+Input: root = [1,2,3], targetSum = 5
+Output: []
+
+Example 3:
+Input: root = [1,2], targetSum = 0
+Output: []
+
+Constraints:
+The number of nodes in the tree is in the range `[0, 5000]`.
+
+`-1000 <= Node.val <= 1000`
+`-1000 <= targetSum <= 1000`",Path Sum II,,,,,
+10092,Custom-Code,DSA,,coding,medium,"Given the `root` of a binary tree, flatten the tree into a ""linked list"":
+The ""linked list"" should use the same `TreeNode` class where the `right` child pointer points to the next node in the list and the `left` child pointer is always `null`.
+
+The ""linked list"" should be in the same order as a pre-order traversal of the binary tree.
+
+
+Example 1:
+Input: root = [1,2,5,3,4,null,6]
+Output: [1,null,2,null,3,null,4,null,5,null,6]
+
+Example 2:
+Input: root = []
+Output: []
+
+Example 3:
+Input: root = [0]
+Output: [0]
+
+Constraints:
+The number of nodes in the tree is in the range `[0, 2000]`.
+
+`-100 <= Node.val <= 100`
+Follow up: Can you flatten the tree in-place (with `O(1)` extra space)?",Flatten Binary Tree to Linked List,,,,,
+10093,Custom-Code,DSA,,coding,medium,"You are given a perfect binary tree where all leaves are on the same level, and every parent has two children. The binary tree has the following definition:
+struct Node {
+  int val;
+  Node *left;
+  Node *right;
+  Node *next;
+}
+Populate each next pointer to point to its next right node. If there is no next right node, the next pointer should be set to `NULL`.
+
+Initially, all next pointers are set to `NULL`.
+
+Follow up:
+You may only use constant extra space.
+
+Recursive approach is fine, you may assume implicit stack space does not count as extra space for this problem.
+
+
+Example 1:
+Input: root = [1,2,3,4,5,6,7]
+Output: [1,#,2,3,#,4,5,6,7,#]
+Explanation: Given the above perfect binary tree (Figure A), your function should populate each next pointer to point to its next right node, just like in Figure B. The serialized output is in level order as connected by the next pointers, with '#' signifying the end of each level.
+
+
+Constraints:
+The number of nodes in the given tree is less than `4096`.
+
+`-1000 <= node.val <= 1000`",Populating Next Right Pointers in Each Node,,,,,
+10094,Custom-Code,DSA,,coding,medium,"Given a binary tree
+struct Node {
+  int val;
+  Node *left;
+  Node *right;
+  Node *next;
+}
+Populate each next pointer to point to its next right node. If there is no next right node, the next pointer should be set to `NULL`.
+
+Initially, all next pointers are set to `NULL`.
+
+Follow up:
+You may only use constant extra space.
+
+Recursive approach is fine, you may assume implicit stack space does not count as extra space for this problem.
+
+
+Example 1:
+Input: root = [1,2,3,4,5,null,7]
+Output: [1,#,2,3,#,4,5,7,#]
+Explanation: Given the above binary tree (Figure A), your function should populate each next pointer to point to its next right node, just like in Figure B. The serialized output is in level order as connected by the next pointers, with '#' signifying the end of each level.
+
+
+Constraints:
+The number of nodes in the given tree is less than `6000`.
+
+`-100 <= node.val <= 100`",Populating Next Right Pointers in Each Node II,,,,,
+10095,Custom-Code,DSA,,coding,easy,"Given an integer `numRows`, return the first numRows of Pascal's triangle.
+
+In Pascal's triangle, each number is the sum of the two numbers directly above it as shown:
+
+Example 1:
+Input: numRows = 5
+Output: [[1],[1,1],[1,2,1],[1,3,3,1],[1,4,6,4,1]]
+
+Example 2:
+Input: numRows = 1
+Output: [[1]]
+
+Constraints:
+`1 <= numRows <= 30`",Pascal's Triangle,,,,,
+10096,Custom-Code,DSA,,coding,easy,"Given an integer `rowIndex`, return the `rowIndexth` (0-indexed) row of the Pascal's triangle.
+
+In Pascal's triangle, each number is the sum of the two numbers directly above it as shown:
+
+Example 1:
+Input: rowIndex = 3
+Output: [1,3,3,1]
+
+Example 2:
+Input: rowIndex = 0
+Output: [1]
+
+Example 3:
+Input: rowIndex = 1
+Output: [1,1]
+
+Constraints:
+`0 <= rowIndex <= 33`
+Follow up: Could you optimize your algorithm to use only `O(rowIndex)` extra space?",Pascal's Triangle II,,,,,
+10097,Custom-Code,DSA,,coding,medium,"Given a `triangle` array, return the minimum path sum from top to bottom.
+
+For each step, you may move to an adjacent number of the row below. More formally, if you are on index `i` on the current row, you may move to either index `i` or index `i + 1` on the next row.
+
+
+Example 1:
+Input: triangle = [[2],[3,4],[6,5,7],[4,1,8,3]]
+Output: 11
+Explanation: The triangle looks like:
+   2
+  3 4
+ 6 5 7
+4 1 8 3
+The minimum path sum from top to bottom is 2 + 3 + 5 + 1 = 11 (underlined above).
+
+
+Example 2:
+Input: triangle = [[-10]]
+Output: -10
+
+Constraints:
+`1 <= triangle.length <= 200`
+`triangle[0].length == 1`
+`triangle[i].length == triangle[i - 1].length + 1`
+`-104 <= triangle[i][j] <= 104`
+Follow up: Could you do this using only `O(n)` extra space, where `n` is the total number of rows in the triangle?",Triangle,,,,,
+10098,Custom-Code,DSA,,coding,easy,"You are given an array `prices` where `prices[i]` is the price of a given stock on the `ith` day.
+
+You want to maximize your profit by choosing a single day to buy one stock and choosing a different day in the future to sell that stock.
+
+Return the maximum profit you can achieve from this transaction. If you cannot achieve any profit, return `0`.
+
+
+Example 1:
+Input: prices = [7,1,5,3,6,4]
+Output: 5
+Explanation: Buy on day 2 (price = 1) and sell on day 5 (price = 6), profit = 6-1 = 5.
+
+Note that buying on day 2 and selling on day 1 is not allowed because you must buy before you sell.
+
+
+Example 2:
+Input: prices = [7,6,4,3,1]
+Output: 0
+Explanation: In this case, no transactions are done and the max profit = 0.
+
+
+Constraints:
+`1 <= prices.length <= 105`
+`0 <= prices[i] <= 104`",Best Time to Buy and Sell Stock,,,,,
+10099,Custom-Code,DSA,,coding,easy,"You are given an array `prices` where `prices[i]` is the price of a given stock on the `ith` day.
+
+Find the maximum profit you can achieve. You may complete as many transactions as you like (i.e., buy one and sell one share of the stock multiple times).
+
+Note: You may not engage in multiple transactions simultaneously (i.e., you must sell the stock before you buy again).
+
+
+Example 1:
+Input: prices = [7,1,5,3,6,4]
+Output: 7
+Explanation: Buy on day 2 (price = 1) and sell on day 3 (price = 5), profit = 5-1 = 4.
+
+Then buy on day 4 (price = 3) and sell on day 5 (price = 6), profit = 6-3 = 3.
+
+
+Example 2:
+Input: prices = [1,2,3,4,5]
+Output: 4
+Explanation: Buy on day 1 (price = 1) and sell on day 5 (price = 5), profit = 5-1 = 4.
+
+Note that you cannot buy on day 1, buy on day 2 and sell them later, as you are engaging multiple transactions at the same time. You must sell before buying again.
+
+
+Example 3:
+Input: prices = [7,6,4,3,1]
+Output: 0
+Explanation: In this case, no transaction is done, i.e., max profit = 0.
+
+
+Constraints:
+`1 <= prices.length <= 3 * 104`
+`0 <= prices[i] <= 104`",Best Time to Buy and Sell Stock II,,,,,
+10100,Custom-Code,DSA,,coding,easy,"Given a string `s`, determine if it is a palindrome, considering only alphanumeric characters and ignoring cases.
+
+
+Example 1:
+Input: s = ""A man, a plan, a canal: Panama""
+Output: true
+Explanation: ""amanaplanacanalpanama"" is a palindrome.
+
+
+Example 2:
+Input: s = ""race a car""
+Output: false
+Explanation: ""raceacar"" is not a palindrome.
+
+
+Constraints:
+`1 <= s.length <= 2 * 105`
+`s` consists only of printable ASCII characters.",Valid Palindrome,,,,,
+10101,Custom-Code,DSA,,coding,medium,"You are given the `root` of a binary tree containing digits from `0` to `9` only.
+
+Each root-to-leaf path in the tree represents a number.
+
+For example, the root-to-leaf path `1 -> 2 -> 3` represents the number `123`.
+
+Return the total sum of all root-to-leaf numbers.
+
+A leaf node is a node with no children.
+
+
+Example 1:
+Input: root = [1,2,3]
+Output: 25
+Explanation:
+The root-to-leaf path `1->2` represents the number `12`.
+
+The root-to-leaf path `1->3` represents the number `13`.
+
+Therefore, sum = 12 + 13 = `25`.
+
+
+Example 2:
+Input: root = [4,9,0,5,1]
+Output: 1026
+Explanation:
+The root-to-leaf path `4->9->5` represents the number 495.
+
+The root-to-leaf path `4->9->1` represents the number 491.
+
+The root-to-leaf path `4->0` represents the number 40.
+
+Therefore, sum = 495 + 491 + 40 = `1026`.
+
+
+Constraints:
+The number of nodes in the tree is in the range `[1, 1000]`.
+
+`0 <= Node.val <= 9`
+The depth of the tree will not exceed `10`.",Sum Root to Leaf Numbers,,,,,
+10102,Custom-Code,DSA,,coding,medium,"Given an `m x n` matrix `board` containing `'X'` and `'O'`, capture all regions surrounded by `'X'`.
+
+A region is captured by flipping all `'O'`s into `'X'`s in that surrounded region.
+
+
+Example 1:
+Input: board = [[""X"",""X"",""X"",""X""],[""X"",""O"",""O"",""X""],[""X"",""X"",""O"",""X""],[""X"",""O"",""X"",""X""]]
+Output: [[""X"",""X"",""X"",""X""],[""X"",""X"",""X"",""X""],[""X"",""X"",""X"",""X""],[""X"",""O"",""X"",""X""]]
+Explanation: Surrounded regions should not be on the border, which means that any 'O' on the border of the board are not flipped to 'X'. Any 'O' that is not on the border and it is not connected to an 'O' on the border will be flipped to 'X'. Two cells are connected if they are adjacent cells connected horizontally or vertically.
+
+
+Example 2:
+Input: board = [[""X""]]
+Output: [[""X""]]
+
+Constraints:
+`m == board.length`
+`n == board[i].length`
+`1 <= m, n <= 200`
+`board[i][j]` is `'X'` or `'O'`.",Surrounded Regions,,,,,
+10103,Custom-Code,DSA,,coding,medium,"Given a string `s`, partition `s` such that every substring of the partition is a palindrome. Return all possible palindrome partitioning of `s`.
+
+A palindrome string is a string that reads the same backward as forward.
+
+
+Example 1:
+Input: s = ""aab""
+Output: [[""a"",""a"",""b""],[""aa"",""b""]]
+
+Example 2:
+Input: s = ""a""
+Output: [[""a""]]
+
+Constraints:
+`1 <= s.length <= 16`
+`s` contains only lowercase English letters.",Palindrome Partitioning,,,,,
+10104,Custom-Code,DSA,,coding,medium,"Given a reference of a node in a connected undirected graph.
+
+Return a deep copy (clone) of the graph.
+
+Each node in the graph contains a val (`int`) and a list (`List[Node]`) of its neighbors.
+
+class Node {
+    public int val;
+    public List<Node> neighbors;
+}
+Test case format:
+For simplicity sake, each node's value is the same as the node's index (1-indexed). For example, the first node with `val = 1`, the second node with `val = 2`, and so on. The graph is represented in the test case using an adjacency list.
+
+Adjacency list is a collection of unordered lists used to represent a finite graph. Each list describes the set of neighbors of a node in the graph.
+
+The given node will always be the first node with `val = 1`. You must return the copy of the given node as a reference to the cloned graph.
+
+
+Example 1:
+Input: adjList = [[2,4],[1,3],[2,4],[1,3]]
+Output: [[2,4],[1,3],[2,4],[1,3]]
+Explanation: There are 4 nodes in the graph.
+
+1st node (val = 1)'s neighbors are 2nd node (val = 2) and 4th node (val = 4).
+
+2nd node (val = 2)'s neighbors are 1st node (val = 1) and 3rd node (val = 3).
+
+3rd node (val = 3)'s neighbors are 2nd node (val = 2) and 4th node (val = 4).
+
+4th node (val = 4)'s neighbors are 1st node (val = 1) and 3rd node (val = 3).
+
+
+Example 2:
+Input: adjList = [[]]
+Output: [[]]
+Explanation: Note that the input contains one empty list. The graph consists of only one node with val = 1 and it does not have any neighbors.
+
+
+Example 3:
+Input: adjList = []
+Output: []
+Explanation: This an empty graph, it does not have any nodes.
+
+
+Example 4:
+Input: adjList = [[2],[1]]
+Output: [[2],[1]]
+
+Constraints:
+`1 <= Node.val <= 100`
+`Node.val` is unique for each node.
+
+Number of Nodes will not exceed 100.
+
+There is no repeated edges and no self-loops in the graph.
+
+The Graph is connected and all nodes can be visited starting from the given node.",Clone Graph,,,,,
+10105,Custom-Code,DSA,,coding,medium,"There are `n` gas stations along a circular route, where the amount of gas at the `ith` station is `gas[i]`.
+
+You have a car with an unlimited gas tank and it costs `cost[i]` of gas to travel from the `ith` station to its next `(i + 1)th` station. You begin the journey with an empty tank at one of the gas stations.
+
+Given two integer arrays `gas` and `cost`, return the starting gas station's index if you can travel around the circuit once in the clockwise direction, otherwise return `-1`. If there exists a solution, it is guaranteed to be unique
+
+Example 1:
+Input: gas = [1,2,3,4,5], cost = [3,4,5,1,2]
+Output: 3
+Explanation:
+Start at station 3 (index 3) and fill up with 4 unit of gas. Your tank = 0 + 4 = 4
+Travel to station 4. Your tank = 4 - 1 + 5 = 8
+Travel to station 0. Your tank = 8 - 2 + 1 = 7
+Travel to station 1. Your tank = 7 - 3 + 2 = 6
+Travel to station 2. Your tank = 6 - 4 + 3 = 5
+Travel to station 3. The cost is 5. Your gas is just enough to travel back to station 3.
+
+Therefore, return 3 as the starting index.
+
+
+Example 2:
+Input: gas = [2,3,4], cost = [3,4,3]
+Output: -1
+Explanation:
+You can't start at station 0 or 1, as there is not enough gas to travel to the next station.
+
+Let's start at station 2 and fill up with 4 unit of gas. Your tank = 0 + 4 = 4
+Travel to station 0. Your tank = 4 - 3 + 2 = 3
+Travel to station 1. Your tank = 3 - 3 + 3 = 3
+You cannot travel back to station 2, as it requires 4 unit of gas but you only have 3.
+
+Therefore, you can't travel around the circuit once no matter where you start.
+
+
+Constraints:
+`gas.length == n`
+`cost.length == n`
+`1 <= n <= 104`
+`0 <= gas[i], cost[i] <= 104`",Gas Station,,,,,
+10106,Custom-Code,DSA,,coding,easy,"Given a non-empty array of integers `nums`, every element appears twice except for one. Find that single one.
+
+Follow up: Could you implement a solution with a linear runtime complexity and without using extra memory?
+
+Example 1:
+Input: nums = [2,2,1]
+Output: 1
+
+Example 2:
+Input: nums = [4,1,2,1,2]
+Output: 4
+
+Example 3:
+Input: nums = [1]
+Output: 1
+
+Constraints:
+`1 <= nums.length <= 3 * 104`
+`-3 * 104 <= nums[i] <= 3 * 104`
+Each element in the array appears twice except for one element which appears only once.",Single Number,,,,,
+10107,Custom-Code,DSA,,coding,medium,"Given an integer array `nums` where every element appears three times except for one, which appears exactly once. Find the single element and return it.
+
+
+Example 1:
+Input: nums = [2,2,3,2]
+Output: 3
+
+Example 2:
+Input: nums = [0,1,0,1,0,1,99]
+Output: 99
+
+Constraints:
+`1 <= nums.length <= 3 * 104`
+`-231 <= nums[i] <= 231 - 1`
+Each element in `nums` appears exactly three times except for one element which appears once.
+
+Follow up: Your algorithm should have a linear runtime complexity. Could you implement it without using extra memory?",Single Number II,,,,,
+10108,Custom-Code,DSA,,coding,medium,"A linked list of length `n` is given such that each node contains an additional random pointer, which could point to any node in the list, or `null`.
+
+Construct a deep copy of the list. The deep copy should consist of exactly `n` brand new nodes, where each new node has its value set to the value of its corresponding original node. Both the `next` and `random` pointer of the new nodes should point to new nodes in the copied list such that the pointers in the original list and copied list represent the same list state. None of the pointers in the new list should point to nodes in the original list.
+
+For example, if there are two nodes `X` and `Y` in the original list, where `X.random --> Y`, then for the corresponding two nodes `x` and `y` in the copied list, `x.random --> y`.
+
+Return the head of the copied linked list.
+
+The linked list is represented in the input/output as a list of `n` nodes. Each node is represented as a pair of `[val, random_index]` where:
+`val`: an integer representing `Node.val`
+`random_index`: the index of the node (range from `0` to `n-1`) that the `random` pointer points to, or `null` if it does not point to any node.
+
+Your code will only be given the `head` of the original linked list.
+
+
+Example 1:
+Input: head = [[7,null],[13,0],[11,4],[10,2],[1,0]]
+Output: [[7,null],[13,0],[11,4],[10,2],[1,0]]
+
+Example 2:
+Input: head = [[1,1],[2,1]]
+Output: [[1,1],[2,1]]
+
+Example 3:
+Input: head = [[3,null],[3,0],[3,null]]
+Output: [[3,null],[3,0],[3,null]]
+
+Example 4:
+Input: head = []
+Output: []
+Explanation: The given linked list is empty (null pointer), so return null.
+
+
+Constraints:
+`0 <= n <= 1000`
+`-10000 <= Node.val <= 10000`
+`Node.random` is `null` or is pointing to some node in the linked list.",Copy List with Random Pointer,,,,,
+10109,Custom-Code,DSA,,coding,medium,"Given a string `s` and a dictionary of strings `wordDict`, return `true` if `s` can be segmented into a space-separated sequence of one or more dictionary words.
+
+Note that the same word in the dictionary may be reused multiple times in the segmentation.
+
+
+Example 1:
+Input: s = ""leetcode"", wordDict = [""leet"",""code""]
+Output: true
+Explanation: Return true because ""leetcode"" can be segmented as ""leet code"".
+
+
+Example 2:
+Input: s = ""applepenapple"", wordDict = [""apple"",""pen""]
+Output: true
+Explanation: Return true because ""applepenapple"" can be segmented as ""apple pen apple"".
+
+Note that you are allowed to reuse a dictionary word.
+
+
+Example 3:
+Input: s = ""catsandog"", wordDict = [""cats"",""dog"",""sand"",""and"",""cat""]
+Output: false
+
+Constraints:
+`1 <= s.length <= 300`
+`1 <= wordDict.length <= 1000`
+`1 <= wordDict[i].length <= 20`
+`s` and `wordDict[i]` consist of only lowercase English letters.
+
+All the strings of `wordDict` are unique.",Word Break,,,,,
+10110,Custom-Code,DSA,,coding,easy,"Given `head`, the head of a linked list, determine if the linked list has a cycle in it.
+
+There is a cycle in a linked list if there is some node in the list that can be reached again by continuously following the `next` pointer. Internally, `pos` is used to denote the index of the node that tail's `next` pointer is connected to. Note that `pos` is not passed as a parameter.
+
+Return `true` if there is a cycle in the linked list. Otherwise, return `false`.
+
+
+Example 1:
+Input: head = [3,2,0,-4], pos = 1
+Output: true
+Explanation: There is a cycle in the linked list, where the tail connects to the 1st node (0-indexed).
+
+
+Example 2:
+Input: head = [1,2], pos = 0
+Output: true
+Explanation: There is a cycle in the linked list, where the tail connects to the 0th node.
+
+
+Example 3:
+Input: head = [1], pos = -1
+Output: false
+Explanation: There is no cycle in the linked list.
+
+
+Constraints:
+The number of the nodes in the list is in the range `[0, 104]`.
+
+`-105 <= Node.val <= 105`
+`pos` is `-1` or a valid index in the linked-list.
+
+Follow up: Can you solve it using `O(1)` (i.e. constant) memory?",Linked List Cycle,,,,,
+10111,Custom-Code,DSA,,coding,medium,"Given a linked list, return the node where the cycle begins. If there is no cycle, return `null`.
+
+There is a cycle in a linked list if there is some node in the list that can be reached again by continuously following the `next` pointer. Internally, `pos` is used to denote the index of the node that tail's `next` pointer is connected to. Note that `pos` is not passed as a parameter.
+
+Notice that you should not modify the linked list.
+
+
+Example 1:
+Input: head = [3,2,0,-4], pos = 1
+Output: tail connects to node index 1
+Explanation: There is a cycle in the linked list, where tail connects to the second node.
+
+
+Example 2:
+Input: head = [1,2], pos = 0
+Output: tail connects to node index 0
+Explanation: There is a cycle in the linked list, where tail connects to the first node.
+
+
+Example 3:
+Input: head = [1], pos = -1
+Output: no cycle
+Explanation: There is no cycle in the linked list.
+
+
+Constraints:
+The number of the nodes in the list is in the range `[0, 104]`.
+
+`-105 <= Node.val <= 105`
+`pos` is `-1` or a valid index in the linked-list.
+
+Follow up: Can you solve it using `O(1)` (i.e. constant) memory?",Linked List Cycle II,,,,,
+10112,Custom-Code,DSA,,coding,medium,"You are given the head of a singly linked-list. The list can be represented as:
+L0 → L1 → ... → Ln - 1 → Ln
+Reorder the list to be on the following form:
+L0 → Ln → L1 → Ln - 1 → L2 → Ln - 2 → ...
+
+You may not modify the values in the list's nodes. Only nodes themselves may be changed.
+
+
+Example 1:
+Input: head = [1,2,3,4]
+Output: [1,4,2,3]
+
+Example 2:
+Input: head = [1,2,3,4,5]
+Output: [1,5,2,4,3]
+
+Constraints:
+The number of nodes in the list is in the range `[1, 5 * 104]`.
+
+`1 <= Node.val <= 1000`",Reorder List,,,,,
+10113,Custom-Code,DSA,,coding,medium,"Given the `root` of a binary tree, return the preorder traversal of its nodes' values.
+
+
+Example 1:
+Input: root = [1,null,2,3]
+Output: [1,2,3]
+
+Example 2:
+Input: root = []
+Output: []
+
+Example 3:
+Input: root = [1]
+Output: [1]
+
+Example 4:
+Input: root = [1,2]
+Output: [1,2]
+
+Example 5:
+Input: root = [1,null,2]
+Output: [1,2]
+
+Constraints:
+The number of nodes in the tree is in the range `[0, 100]`.
+
+`-100 <= Node.val <= 100`
+Follow up: Recursive solution is trivial, could you do it iteratively?",Binary Tree Preorder Traversal,,,,,
+10114,Custom-Code,DSA,,coding,medium,"Given the `root` of a binary tree, return the postorder traversal of its nodes' values.
+
+
+Example 1:
+Input: root = [1,null,2,3]
+Output: [3,2,1]
+
+Example 2:
+Input: root = []
+Output: []
+
+Example 3:
+Input: root = [1]
+Output: [1]
+
+Example 4:
+Input: root = [1,2]
+Output: [2,1]
+
+Example 5:
+Input: root = [1,null,2]
+Output: [2,1]
+
+Constraints:
+The number of the nodes in the tree is in the range `[0, 100]`.
+
+`-100 <= Node.val <= 100`
+Follow up:
+Recursive solution is trivial, could you do it iteratively?",Binary Tree Postorder Traversal,,,,,
+10115,Custom-Code,DSA,,coding,medium,"Design a data structure that follows the constraints of a Least Recently Used (LRU) cache.
+
+Implement the `LRUCache` class:
+`LRUCache(int capacity)` Initialize the LRU cache with positive size `capacity`.
+
+`int get(int key)` Return the value of the `key` if the key exists, otherwise return `-1`.
+
+`void put(int key, int value)` Update the value of the `key` if the `key` exists. Otherwise, add the `key-value` pair to the cache. If the number of keys exceeds the `capacity` from this operation, evict the least recently used key.
+
+Follow up:
+Could you do `get` and `put` in `O(1)` time complexity?
+
+Example 1:
+Input
+[""LRUCache"", ""put"", ""put"", ""get"", ""put"", ""get"", ""put"", ""get"", ""get"", ""get""]
+[[2], [1, 1], [2, 2], [1], [3, 3], [2], [4, 4], [1], [3], [4]]
+Output
+[null, null, null, 1, null, -1, null, -1, 3, 4]
+Explanation
+LRUCache lRUCache = new LRUCache(2);
+lRUCache.put(1, 1); // cache is {1=1}
+lRUCache.put(2, 2); // cache is {1=1, 2=2}
+lRUCache.get(1);    // return 1
+lRUCache.put(3, 3); // LRU key was 2, evicts key 2, cache is {1=1, 3=3}
+lRUCache.get(2);    // returns -1 (not found)
+lRUCache.put(4, 4); // LRU key was 1, evicts key 1, cache is {4=4, 3=3}
+lRUCache.get(1);    // return -1 (not found)
+lRUCache.get(3);    // return 3
+lRUCache.get(4);    // return 4
+
+Constraints:
+`1 <= capacity <= 3000`
+`0 <= key <= 3000`
+`0 <= value <= 104`
+At most `3 * 104` calls will be made to `get` and `put`.",LRU Cache,,,,,
+10116,Custom-Code,DSA,,coding,medium,"Given the `head` of a singly linked list, sort the list using insertion sort, and return the sorted list's head.
+
+The steps of the insertion sort algorithm:
+Insertion sort iterates, consuming one input element each repetition and growing a sorted output list.
+
+At each iteration, insertion sort removes one element from the input data, finds the location it belongs within the sorted list and inserts it there.
+
+It repeats until no input elements remain.
+
+The following is a graphical example of the insertion sort algorithm. The partially sorted list (black) initially contains only the first element in the list. One element (red) is removed from the input data and inserted in-place into the sorted list with each iteration.
+
+
+Example 1:
+Input: head = [4,2,1,3]
+Output: [1,2,3,4]
+
+Example 2:
+Input: head = [-1,5,3,4,0]
+Output: [-1,0,3,4,5]
+
+Constraints:
+The number of nodes in the list is in the range `[1, 5000]`.
+
+`-5000 <= Node.val <= 5000`",Insertion Sort List,,,,,
+10117,Custom-Code,DSA,,coding,medium,"Given the `head` of a linked list, return the list after sorting it in ascending order.
+
+Follow up: Can you sort the linked list in `O(n logn)` time and `O(1)` memory (i.e. constant space)?
+
+Example 1:
+Input: head = [4,2,1,3]
+Output: [1,2,3,4]
+
+Example 2:
+Input: head = [-1,5,3,4,0]
+Output: [-1,0,3,4,5]
+
+Example 3:
+Input: head = []
+Output: []
+
+Constraints:
+The number of nodes in the list is in the range `[0, 5 * 104]`.
+
+`-105 <= Node.val <= 105`",Sort List,,,,,
+10118,Custom-Code,DSA,,coding,medium,"Evaluate the value of an arithmetic expression in Reverse Polish Notation.
+
+Valid operators are `+`, `-`, `*`, and `/`. Each operand may be an integer or another expression.
+
+Note that division between two integers should truncate toward zero.
+
+It is guaranteed that the given RPN expression is always valid. That means the expression would always evaluate to a result, and there will not be any division by zero operation.
+
+
+Example 1:
+Input: tokens = [""2"",""1"",""+"",""3"",""*""]
+Output: 9
+Explanation: ((2 + 1) * 3) = 9
+
+Example 2:
+Input: tokens = [""4"",""13"",""5"",""/"",""+""]
+Output: 6
+Explanation: (4 + (13 / 5)) = 6
+
+Example 3:
+Input: tokens = [""10"",""6"",""9"",""3"",""+"",""-11"",""*"",""/"",""*"",""17"",""+"",""5"",""+""]
+Output: 22
+Explanation: ((10 * (6 / ((9 + 3) * -11))) + 17) + 5
+= ((10 * (6 / (12 * -11))) + 17) + 5
+= ((10 * (6 / -132)) + 17) + 5
+= ((10 * 0) + 17) + 5
+= (0 + 17) + 5
+= 17 + 5
+= 22
+
+Constraints:
+`1 <= tokens.length <= 104`
+`tokens[i]` is either an operator: `""+""`, `""-""`, `""*""`, or `""/""`, or an integer in the range `[-200, 200]`.",Evaluate Reverse Polish Notation,,,,,
+10119,Custom-Code,DSA,,coding,medium,"Given an input string `s`, reverse the order of the words.
+
+A word is defined as a sequence of non-space characters. The words in `s` will be separated by at least one space.
+
+Return a string of the words in reverse order concatenated by a single space.
+
+Note that `s` may contain leading or trailing spaces or multiple spaces between two words. The returned string should only have a single space separating the words. Do not include any extra spaces.
+
+
+Example 1:
+Input: s = ""the sky is blue""
+Output: ""blue is sky the""
+
+Example 2:
+Input: s = ""  hello world  ""
+Output: ""world hello""
+Explanation: Your reversed string should not contain leading or trailing spaces.
+
+
+Example 3:
+Input: s = ""a good   example""
+Output: ""example good a""
+Explanation: You need to reduce multiple spaces between two words to a single space in the reversed string.
+
+
+Example 4:
+Input: s = ""  Bob    Loves  Alice   ""
+Output: ""Alice Loves Bob""
+
+Example 5:
+Input: s = ""Alice does not even like bob""
+Output: ""bob like even not does Alice""
+
+Constraints:
+`1 <= s.length <= 104`
+`s` contains English letters (upper-case and lower-case), digits, and spaces `' '`.
+
+There is at least one word in `s`.
+
+Follow up: Could you solve it in-place with `O(1)` extra space?",Reverse Words in a String,,,,,
